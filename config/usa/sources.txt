@@ -334,6 +334,7 @@ src/auto/sub_0800F3F8.c sub_0800F3F8
 src/auto/sub_0800F420.c sub_0800F420
 src/auto/sub_0800F454.c sub_0800F454
 src/auto/sub_0800F47C.c sub_0800F47C
+src/auto/sub_0800F4A4.c sub_0800F4A4
 src/auto/sub_0800F548.c sub_0800F548
 src/auto/sub_0800F5B0.c sub_0800F5B0
 src/auto/sub_0800F81C.c sub_0800F81C
