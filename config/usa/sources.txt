@@ -57,6 +57,7 @@ src/auto/sub_08001DD4.c sub_08001DD4
 src/auto/sub_08001E24.c sub_08001E24
 src/auto/sub_08001E64.c sub_08001E64
 src/auto/sub_08001E98.c sub_08001E98
+src/auto/sub_08001EE8.c sub_08001EE8
 src/auto/sub_080020A8.c sub_080020A8
 src/auto/sub_080020D4.c sub_080020D4
 src/auto/sub_080020FC.c sub_080020FC
