@@ -102,6 +102,7 @@ src/auto/sub_08005524.c sub_08005524
 src/auto/sub_0800554C.c sub_0800554C
 src/auto/sub_080055AC.c sub_080055AC
 src/auto/sub_080055E4.c sub_080055E4
+src/auto/sub_0800561C.c sub_0800561C
 src/auto/sub_08005648.c sub_08005648
 src/auto/sub_08005674.c sub_08005674
 src/auto/sub_0800569C.c sub_0800569C
