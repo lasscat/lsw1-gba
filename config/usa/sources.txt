@@ -820,6 +820,7 @@ src/auto/sub_0802D4B4.c sub_0802D4B4
 src/auto/sub_0802D518.c sub_0802D518
 src/auto/sub_0802D5D4.c sub_0802D5D4
 src/auto/sub_0802D640.c sub_0802D640
+src/auto/sub_0802D688.c sub_0802D688
 src/auto/sub_0802D6B8.c sub_0802D6B8
 src/auto/sub_0802D6E0.c sub_0802D6E0
 src/auto/sub_0802D8EC.c sub_0802D8EC
