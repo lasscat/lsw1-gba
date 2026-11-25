@@ -972,6 +972,7 @@ src/auto/sub_080378D4.c sub_080378D4
 src/auto/sub_0803792C.c sub_0803792C
 src/auto/sub_080379F4.c sub_080379F4
 src/auto/sub_08037A70.c sub_08037A70
+src/auto/sub_08037A90.c sub_08037A90
 src/auto/sub_08037FF8.c sub_08037FF8
 src/auto/sub_08038024.c sub_08038024
 src/auto/sub_080380AC.c sub_080380AC
