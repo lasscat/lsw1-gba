@@ -233,6 +233,7 @@ src/auto/sub_0800C090.c sub_0800C090
 src/auto/sub_0800C0BC.c sub_0800C0BC
 src/auto/sub_0800C100.c sub_0800C100
 src/auto/sub_0800C128.c sub_0800C128
+src/auto/sub_0800C150.c sub_0800C150
 src/auto/sub_0800C17C.c sub_0800C17C
 src/auto/sub_0800C278.c sub_0800C278
 src/auto/sub_0800C364.c sub_0800C364
