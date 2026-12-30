@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct unk {
     unsigned char b0;
     unsigned char b1;

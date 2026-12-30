@@ -1,21 +1,10 @@
+#include "functions.h"
+
 extern void sub_08000F24(void *);
 extern void sub_080020FC(void *, int);
-extern void sub_08002138(void *, unsigned int);
-extern void sub_08004458(unsigned char, unsigned char);
-extern void sub_080047B4(void);
-extern int sub_08004B18(int);
-extern int sub_08017400(int, int);
-extern void sub_0802AB84(void *);
-extern void sub_08031434(void *, int);
 extern void sub_08036AF0(void *, unsigned int);
 extern void sub_08037548(void *, int, unsigned int, int);
-extern void sub_0803ABE0(void *);
-extern void sub_0803AF10(void *);
-extern int sub_0803AFA4(void *);
-extern void sub_0803B02C(void *, int, int);
 extern void sub_0803B074(void *, int, int);
-extern void sub_0803B0D4(void *);
-extern void sub_0803B148(void *, int, int);
 extern unsigned char gUnknown_03002BEC;
 
 struct RowA {

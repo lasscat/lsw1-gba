@@ -1,5 +1,5 @@
-extern int sub_08017400(int a, int b);
-extern int sub_08012EC8(int a, int b);
+#include "functions.h"
+
 extern void sub_08009C00(void);
 
 struct Obj351E0

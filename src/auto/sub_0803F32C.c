@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct S { int unk0; int unk4; int unk8; int unkC; };
 extern struct S gUnknown_0300701C[];
 extern int gUnknown_030072EC;

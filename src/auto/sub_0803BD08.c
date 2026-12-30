@@ -1,4 +1,4 @@
-extern void sub_0803BD34(void *obj, int val);
+#include "functions.h"
 
 struct Obj {
     unsigned char _00[0xE0];

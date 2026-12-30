@@ -1,4 +1,4 @@
-extern void sub_080125F8(void);
+#include "functions.h"
 
 /* Closes the window 1 right edge from 0xa0 down to 0, two pixels per frame. */
 void sub_08018E68(unsigned short a)

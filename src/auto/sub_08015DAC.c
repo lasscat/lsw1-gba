@@ -1,3 +1,5 @@
+#include "functions.h"
+
 typedef struct Node {
     struct Node *next;
     unsigned int unk04;

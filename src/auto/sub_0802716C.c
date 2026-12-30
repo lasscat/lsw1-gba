@@ -1,11 +1,11 @@
+#include "functions.h"
+
 extern unsigned int gUnknown_03006AF0[];
 
 void sub_08009F98(int a, int b, int c);
 void *sub_0802D28C(int arg0, int arg1, int arg2, int arg3);
 void sub_0800074C(void *arg0, void *arg1);
-void sub_0800EABC(int a, int b, int c, int d);
 void *sub_0802D408(int a, int b, int c, int d);
-void sub_0802720C(void);
 
 struct S2716C {
     int unk[3];

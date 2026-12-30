@@ -1,4 +1,4 @@
-extern void sub_0800F340(void *, int);
+#include "functions.h"
 
 void sub_0800F3F8(void *arg)
 {

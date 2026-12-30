@@ -1,6 +1,4 @@
-extern void sub_080053D4(unsigned int a, unsigned int b);
-extern int sub_08005B90(int a, void *b, unsigned short c, unsigned short d);
-extern void sub_08029D70(void);
+#include "functions.h"
 
 struct S6AFC {
     unsigned int a;

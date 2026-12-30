@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct S08009FE8 {
     short f0;
     short f2;

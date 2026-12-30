@@ -1,3 +1,5 @@
+#include "functions.h"
+
 typedef struct {
     void *object;
     int value1;
@@ -5,7 +7,6 @@ typedef struct {
 } Camera;
 
 extern Camera gUnknown_030069AC;
-extern void sub_08006988(int, int, int);
 
 void sub_0802031C(unsigned char flag)
 {

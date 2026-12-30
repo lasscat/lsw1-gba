@@ -1,5 +1,5 @@
-int sub_08017400(int a, int b);
-void sub_08008FC0(void);
+#include "functions.h"
+
 typedef struct {
     int unk0[3];
     int unkC;

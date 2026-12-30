@@ -1,3 +1,5 @@
+#include "functions.h"
+
 extern unsigned int gUnknown_03006FD4;
 
 typedef struct {

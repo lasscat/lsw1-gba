@@ -1,3 +1,5 @@
+#include "functions.h"
+
 typedef struct {
     unsigned int unused0[2];
     unsigned int value;
@@ -12,8 +14,6 @@ extern State gUnknown_0300368C;
 extern unsigned char gUnknown_030069BC[];
 extern Flags gUnknown_03003430;
 extern int sub_08012008(void *, int, int, int, int);
-extern void sub_080204CC(void);
-extern void sub_08013DEC(unsigned int, unsigned int, unsigned int);
 
 void sub_0802041C(void)
 {

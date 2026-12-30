@@ -1,4 +1,4 @@
-void sub_0800F420(void *arg0, int arg1);
+#include "functions.h"
 
 void sub_0800F4A4(void *arg0)
 {

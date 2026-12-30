@@ -1,7 +1,6 @@
-extern unsigned char gUnknown_03002C54[];
+#include "functions.h"
 
-void sub_08007364(int);
-void sub_080073A0(int);
+extern unsigned char gUnknown_03002C54[];
 
 void sub_08007318(int idx)
 {

@@ -1,3 +1,5 @@
+#include "functions.h"
+
 extern const unsigned char gUnknown_0805714C[];
 
 unsigned int sub_080393C4(void);

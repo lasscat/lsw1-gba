@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct S35EC0 {
     unsigned char filler0[0x5f];
     unsigned char unk5F;
@@ -8,8 +10,6 @@ struct S35EC0 {
 };
 
 void sub_080020FC(struct S35EC0 *obj, int val);
-int sub_08017400(int a, int b);
-int sub_08017484(int x);
 
 void sub_08035EC0(struct S35EC0 *arg)
 {

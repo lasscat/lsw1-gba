@@ -1,3 +1,5 @@
+#include "functions.h"
+
 void sub_08011AD4(unsigned int a, unsigned short *b, int c, unsigned char *d)
 {
     int e = 0x100;

@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct S1731C {
     int unk0[7];
     int unk1C;
@@ -9,10 +11,6 @@ extern int gUnknown_0300497C;
 extern int gUnknown_03004978;
 extern struct S1731C *gUnknown_030034A4;
 extern unsigned short gUnknown_03003430[];
-
-int sub_080177BC(void);
-unsigned int sub_08047C5C(unsigned int a, unsigned int b);
-void sub_08017614(unsigned int arg0);
 
 void sub_0801731C(void)
 {

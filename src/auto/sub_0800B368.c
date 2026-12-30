@@ -1,5 +1,5 @@
-void sub_08004458(unsigned char a, unsigned char b);
-extern unsigned int sub_0802AFC8(unsigned int a);
+#include "functions.h"
+
 extern unsigned int gUnknown_03002BE8;
 extern unsigned int gUnknown_030031C4;
 

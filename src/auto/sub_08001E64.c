@@ -1,3 +1,5 @@
+#include "functions.h"
+
 void sub_08001E64(void *arg0)
 {
     void *r3 = *(void **)((unsigned char *)arg0 + 0x6c);

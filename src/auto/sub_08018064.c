@@ -1,7 +1,8 @@
+#include "functions.h"
+
 extern unsigned int gUnknown_03004980[];
 
 void sub_08013828(void *, const void *, int);
-int sub_08018028(const unsigned short *, int);
 int sub_08018198(int, int, int);
 
 extern const unsigned char gUnknown_0804BF40[];

@@ -1,3 +1,5 @@
+#include "functions.h"
+
 /* Placeholder names: the struct and the meaning of the flag bits are not known yet. */
 
 struct unk

@@ -1,13 +1,9 @@
-extern void *sub_08004A14(unsigned char arg0, unsigned char arg1);
+#include "functions.h"
+
 void *sub_08000234(void);
-extern void sub_08002138(void *arg0, unsigned int arg1);
 extern void sub_080020FC(void *obj, int val);
 extern void sub_08000DA4(void *arg0, int arg1, int arg2);
-extern int sub_0801419C(int x, int y);
-extern void sub_080144F4(void *arg0);
-extern unsigned int sub_08004A5C(unsigned char arg0, unsigned char arg1);
 extern unsigned char gUnknown_05000008[];
-void sub_0803C91C(void);
 
 struct Entry {
     unsigned int unk00;

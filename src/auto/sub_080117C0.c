@@ -1,3 +1,5 @@
+#include "functions.h"
+
 extern unsigned char gUnknown_0300332C[];
 
 struct S117C0 {

@@ -1,4 +1,4 @@
-int sub_080177BC(void);
+#include "functions.h"
 
 short sub_080174FC(unsigned short x)
 {

@@ -1,3 +1,5 @@
+#include "functions.h"
+
 void sub_08035E60(void)
 {
     unsigned int i;

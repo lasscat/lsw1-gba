@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct Pair40 {
     int f0;
     int f4;

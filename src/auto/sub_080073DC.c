@@ -1,3 +1,5 @@
+#include "functions.h"
+
 extern unsigned char gUnknown_03002C54[];
 
 struct Unk {

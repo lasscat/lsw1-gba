@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct Ent {
     char pad00[24];
     int f18;

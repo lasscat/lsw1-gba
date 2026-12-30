@@ -1,3 +1,5 @@
+#include "functions.h"
+
 int sub_08011EC4(int *counter, unsigned int limit, unsigned int value, unsigned int flag, unsigned short mask0, unsigned short mask1, unsigned short mask2)
 {
     int ret = 1;

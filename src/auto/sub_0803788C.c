@@ -1,4 +1,4 @@
-extern void sub_08004458(int a, int b);
+#include "functions.h"
 
 void sub_0803788C(unsigned char *p)
 {

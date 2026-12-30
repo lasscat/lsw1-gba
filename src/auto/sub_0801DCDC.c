@@ -1,3 +1,5 @@
+#include "functions.h"
+
 int sub_0801D0AC(int);
 void sub_0801DA04(int, int);
 

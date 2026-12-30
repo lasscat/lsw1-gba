@@ -1,5 +1,5 @@
-extern void sub_08035F20(void *obj);
-extern void sub_08036DA0(void *obj);
+#include "functions.h"
+
 extern void sub_080020FC(void *obj, int val);
 extern void sub_080393C4(void *obj, unsigned int val);
 

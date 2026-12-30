@@ -1,3 +1,5 @@
+#include "functions.h"
+
 extern unsigned int gUnknown_030049F0[];
 
 void sub_0801B844(unsigned int a, unsigned int b)

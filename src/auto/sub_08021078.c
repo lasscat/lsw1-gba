@@ -1,3 +1,5 @@
+#include "functions.h"
+
 typedef struct {
     unsigned char pad00[0x0c];
     unsigned int f0c;

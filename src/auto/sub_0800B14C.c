@@ -1,4 +1,4 @@
-void sub_0801C404(int);
+#include "functions.h"
 
 extern unsigned char gUnknown_03002BDC;
 extern unsigned int gUnknown_03006B14;

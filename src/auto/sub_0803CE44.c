@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct Entry {
     unsigned char pad0[0x16];
     unsigned char f16;
@@ -39,21 +41,13 @@ extern unsigned char gUnknown_0300332C[];
 extern int sub_0801BEB8(int);
 extern unsigned short gUnknown_03003430;
 
-extern void sub_08000D00(void *, int);
 extern void sub_08000F78(int *, int, int, int);
 extern void sub_080020FC(void *, int);
-extern void sub_08004458(unsigned char, unsigned char);
 extern int sub_0801BEB8(int);
 extern void sub_0802B450(unsigned char *);
-extern void sub_0802B4B8(void *);
-extern void sub_0802B604(unsigned char *);
-extern void sub_0802B7C8(void);
 extern int sub_0802B814(void *);
-extern void sub_0802B88C(void *);
 extern void sub_0802B99C(void *);
-extern void sub_0802BA5C(void *);
 extern void *sub_0803C330(void *);
-extern void sub_0803D098(void *);
 
 void sub_0803CE44(struct Obj *p)
 {

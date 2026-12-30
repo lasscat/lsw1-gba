@@ -1,3 +1,5 @@
+#include "functions.h"
+
 extern unsigned char gUnknown_03002E70;
 extern unsigned char gUnknown_03002E74[];
 

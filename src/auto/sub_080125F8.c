@@ -1,6 +1,6 @@
-extern unsigned int gUnknown_0300366C;
+#include "functions.h"
 
-void VBlankIntrWait(void);
+extern unsigned int gUnknown_0300366C;
 
 void sub_080125F8(void)
 {

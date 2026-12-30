@@ -1,5 +1,5 @@
-extern int sub_0802C9D4(int);
-extern int sub_0802C98C(int, int);
+#include "functions.h"
+
 extern unsigned char gUnknown_03006B1C[];
 extern unsigned int gUnknown_03006B14;
 

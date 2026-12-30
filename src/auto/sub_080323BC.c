@@ -1,3 +1,5 @@
+#include "functions.h"
+
 /* Object state machine: dispatches on the state byte at offset 0xe2.
    Field names and offsets follow the neighbouring reconstructions. */
 
@@ -12,7 +14,6 @@ struct unk {
 
 extern void sub_080020FC(struct unk *obj, int val);
 extern void sub_08036AF0(unsigned int obj, unsigned int val);
-extern void sub_0803ABE0(struct unk *obj);
 
 void sub_080323BC(struct unk *arg0)
 {

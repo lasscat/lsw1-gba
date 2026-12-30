@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct S_30034A4
 {
     int unk0;

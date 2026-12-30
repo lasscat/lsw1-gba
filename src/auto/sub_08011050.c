@@ -1,9 +1,10 @@
+#include "functions.h"
+
 extern unsigned int gUnknown_0300340C;
 extern unsigned char gUnknown_0300332C[];
 
 extern void sub_0801C6AC(unsigned int arg);
 extern void sub_0801C19C(unsigned int arg);
-extern void sub_0800FD8C(int arg0, int arg1);
 
 void sub_08011050(int arg0)
 {

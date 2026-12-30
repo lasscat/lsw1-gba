@@ -1,3 +1,5 @@
+#include "functions.h"
+
 int sub_080150FC(int arg)
 {
     int r1 = 0;

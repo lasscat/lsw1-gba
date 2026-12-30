@@ -1,5 +1,4 @@
-extern void *sub_08004A14(unsigned char, unsigned char);
-extern void *sub_0803C430(void *);
+#include "functions.h"
 
 void *sub_0803C400(unsigned char a, unsigned char b)
 {

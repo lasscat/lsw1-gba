@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct Node
 {
     struct Node *next;
@@ -22,7 +24,6 @@ struct Other
 };
 
 void sub_08033374(int a, int b);
-void sub_080312B0(int a, int b, int c, int d, int e, int f, int g, void *h);
 
 void sub_08042C80(struct Node *a, struct Other *b)
 {

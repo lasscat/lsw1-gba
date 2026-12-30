@@ -1,3 +1,5 @@
+#include "functions.h"
+
 extern void *gUnknown_030031D0;
 extern unsigned int gUnknown_030031D4;
 
@@ -8,8 +10,6 @@ struct E640Entry {
     unsigned char unk3;
     unsigned int unk4;
 };
-
-extern void sub_0800E6F8(struct E640Entry *);
 
 void sub_0800E640(void)
 {

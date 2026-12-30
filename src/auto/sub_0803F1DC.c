@@ -1,3 +1,5 @@
+#include "functions.h"
+
 void sub_08033374(int a, int b);
 
 struct Sub0803F1DC {

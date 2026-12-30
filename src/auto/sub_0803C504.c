@@ -1,5 +1,4 @@
-void *sub_08004A14(unsigned char, unsigned char);
-void *sub_0803C534(void *);
+#include "functions.h"
 
 void *sub_0803C504(unsigned char r0, unsigned char r1)
 {

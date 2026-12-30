@@ -1,4 +1,4 @@
-int sub_08014B90(int a, int *p);
+#include "functions.h"
 
 int sub_080147CC(int *p)
 {

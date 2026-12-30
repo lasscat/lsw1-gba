@@ -1,3 +1,5 @@
+#include "functions.h"
+
 void sub_08017264(void)
 {
     int zero = 0;

@@ -1,11 +1,11 @@
+#include "functions.h"
+
 extern unsigned int gUnknown_0300340C;
 extern unsigned char gUnknown_03006B1C[];
 
-extern void sub_0802D640(void);
 extern void sub_0801C19C(unsigned int arg);
 extern void sub_08000F24(void *p);
 extern void sub_080020FC(void *obj, int val);
-extern void sub_08002138(void *arg0, unsigned int arg1);
 extern void sub_0802E2CC(void *p);
 
 struct State {

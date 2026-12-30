@@ -1,7 +1,7 @@
+#include "functions.h"
+
 extern unsigned char gUnknown_03006B1C[];
 extern volatile unsigned char gUnknown_03006690[];
-
-extern void sub_08046734(void);
 
 void sub_0801C368(void)
 {

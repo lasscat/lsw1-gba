@@ -1,8 +1,8 @@
+#include "functions.h"
+
 void *sub_0801D0AC(const char *a);
-char *sub_08047968(const char *s, int c);
 void *sub_08047878(void *dst, const void *src, unsigned int len);
 void *memcpy(void *dst, const void *src, unsigned int len);
-unsigned int strlen(const char *s);
 extern char gUnknown_03002D12[];
 
 char *sub_0800F81C(const char *a)

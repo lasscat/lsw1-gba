@@ -1,3 +1,5 @@
+#include "functions.h"
+
 extern unsigned int gUnknown_08071674[];
 
 struct S414F4

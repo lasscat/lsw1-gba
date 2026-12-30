@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct Sub08016A60Inner
 {
     unsigned char pad[6];

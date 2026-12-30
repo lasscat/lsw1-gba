@@ -1,3 +1,5 @@
+#include "functions.h"
+
 void sub_080020FC(void *obj, unsigned int val);
 void sub_08036AF0(void *obj, unsigned int val);
 

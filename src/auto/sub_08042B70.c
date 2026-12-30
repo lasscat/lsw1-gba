@@ -1,6 +1,7 @@
+#include "functions.h"
+
 extern unsigned int gUnknown_0300340C;
 
-void sub_08042BE8(void *arg0);
 void sub_08042C80(void);
 void sub_08042D08(void);
 

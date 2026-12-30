@@ -1,6 +1,5 @@
-void sub_08037FF8(void *arg);
-void sub_0802AB1C(void *arg, unsigned int value);
-extern void sub_08037798(void *obj, int val);
+#include "functions.h"
+
 extern void sub_08036AF0(unsigned int obj, unsigned int val);
 
 void sub_08038830(void *arg0, void *arg1)

@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct BoxState
 {
     int field_00;
@@ -14,10 +16,6 @@ struct BoxState
 };
 
 extern struct BoxState gUnknown_03006960;
-
-extern void sub_0801EABC(int idx, int x1, int y1, int x2, int y2);
-extern void sub_0801EB1C(int idx, int sub, int a, int b, unsigned short c);
-extern void sub_08005648(unsigned short a);
 
 void sub_0801ECD0(unsigned short a)
 {

@@ -1,10 +1,11 @@
+#include "functions.h"
+
 struct P {
     int x;
     int y;
 };
 extern int sub_080130D4(struct P p);
 extern int sub_08013254(struct P, int, int);
-extern int sub_0801BFB8(int, int, int);
 extern int gUnknown_03002E14[];
 int sub_0801CAD8(struct P pos, int arg2, int arg3)
 {

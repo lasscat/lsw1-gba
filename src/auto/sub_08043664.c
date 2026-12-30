@@ -1,6 +1,6 @@
+#include "functions.h"
+
 int sub_08033374(int a, int b);
-void sub_0802E70C(int a, int b, int c, int d, int e, int f);
-void sub_080435B4(void *a);
 
 void sub_08043664(unsigned char *a, unsigned char *b)
 {

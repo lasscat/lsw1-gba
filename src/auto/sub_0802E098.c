@@ -1,3 +1,5 @@
+#include "functions.h"
+
 extern void sub_0801C19C(unsigned int arg);
 
 void sub_0802E098(unsigned char *arg0, int arg1)

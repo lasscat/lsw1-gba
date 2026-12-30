@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct Item {
     struct Item *next;
     unsigned char pad[88];

@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct S08000560
 {
     unsigned int w0;
@@ -10,7 +12,6 @@ extern struct S08000560 gUnknown_030024E0;
 extern struct S08000560 gUnknown_030024EC;
 extern unsigned char *gUnknown_03002BBC;
 
-void sub_080005F4(unsigned int mask);
 void *sub_08047910(void *dest, unsigned char val, unsigned int len);
 
 void sub_08000560(void)

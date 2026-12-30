@@ -1,3 +1,5 @@
+#include "functions.h"
+
 extern void sub_080020FC(struct unk *obj, int val);
 
 struct unk

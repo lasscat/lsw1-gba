@@ -1,3 +1,5 @@
+#include "functions.h"
+
 void sub_080185E8(unsigned short a, unsigned short b)
 {
     unsigned short c = b;

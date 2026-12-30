@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct S4C7A8 {
     int v0;
     int u04[4];

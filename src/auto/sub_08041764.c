@@ -1,3 +1,5 @@
+#include "functions.h"
+
 extern int sub_0803F438(void *a, int b, int c);
 
 struct unk {

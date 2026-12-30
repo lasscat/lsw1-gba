@@ -1,3 +1,5 @@
+#include "functions.h"
+
 extern unsigned char gUnknown_030049F0[];
 
 int sub_0801BB8C(int a, int b)

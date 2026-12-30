@@ -1,6 +1,6 @@
-extern unsigned short gUnknown_03006B1C[];
+#include "functions.h"
 
-void sub_080414F4(unsigned int, void *, int);
+extern unsigned short gUnknown_03006B1C[];
 
 struct S41550
 {

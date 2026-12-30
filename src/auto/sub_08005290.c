@@ -1,3 +1,5 @@
+#include "functions.h"
+
 unsigned short sub_08005290(unsigned short x)
 {
     if (x & 1) {

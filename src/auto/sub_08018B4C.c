@@ -1,3 +1,5 @@
+#include "functions.h"
+
 extern int gUnknown_030049E8;
 extern void *gUnknown_030049D4;
 extern void *gUnknown_03002F30;
@@ -7,11 +9,7 @@ extern int gUnknown_030049EC;
 extern int *gUnknown_030034A4;
 extern unsigned int gUnknown_03006B18;
 
-extern void sub_0800A040(void);
-extern void CpuFastSet(void *src, void *dst, unsigned int mode);
 extern void sub_0800A404(int a0, int a1, int a2, int a3, int a4, void *a5);
-extern void sub_080188B8(void);
-extern void sub_080125F8(void);
 
 void sub_08018B4C(void)
 {

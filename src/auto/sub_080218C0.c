@@ -1,8 +1,5 @@
-void sub_08006DA4(int a0, int a1, int a2);
-void sub_0801BE48(void);
-void sub_08021980(void);
-void sub_08031644(int, int);
-int sub_080316D4(int);
+#include "functions.h"
+
 extern unsigned int gUnknown_0300368C[];
 extern unsigned int gUnknown_03002C50[];
 extern unsigned short gUnknown_03003430[];

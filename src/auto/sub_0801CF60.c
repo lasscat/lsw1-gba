@@ -1,10 +1,10 @@
+#include "functions.h"
+
 extern unsigned int gUnknown_03006B14;
 extern void *gUnknown_0300340C;
 
-extern void sub_08002138(void *, unsigned int);
 extern void sub_080020FC(void *, int);
 extern void sub_08000F24(void *);
-extern void sub_08018840(unsigned short, unsigned int);
 
 struct Obj {
     unsigned char pad00[0x40];

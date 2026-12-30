@@ -1,4 +1,4 @@
-extern int sub_08013490(unsigned int, unsigned int, int *);
+#include "functions.h"
 
 char *sub_0801D174(int arg, char *buf)
 {

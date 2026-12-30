@@ -1,7 +1,7 @@
+#include "functions.h"
+
 extern unsigned short gUnknown_03002BD8;
 extern unsigned int gUnknown_03002BFC;
-unsigned short sub_08005290(unsigned short x);
-unsigned int sub_08004F2C(unsigned char *a, unsigned int b, unsigned char c);
 
 unsigned int sub_08004E40(unsigned char *a0, unsigned char *a1, unsigned int a2)
 {

@@ -1,3 +1,5 @@
+#include "functions.h"
+
 typedef struct
 {
     unsigned int sad;

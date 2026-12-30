@@ -1,5 +1,5 @@
-void sub_0800554C(unsigned short mode);
-extern void *sub_080135D0(int);
+#include "functions.h"
+
 extern unsigned char gUnknown_03002C50[];
 
 void sub_08005388(void)

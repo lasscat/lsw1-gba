@@ -1,4 +1,4 @@
-extern int sub_08017400(int a, int b);
+#include "functions.h"
 
 unsigned char sub_080369BC(unsigned char *p)
 {

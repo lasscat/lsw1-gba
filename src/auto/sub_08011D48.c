@@ -1,6 +1,6 @@
-extern unsigned short gUnknown_03003430[];
+#include "functions.h"
 
-void sub_08011C8C(void);
+extern unsigned short gUnknown_03003430[];
 
 void sub_08011D48(void)
 {

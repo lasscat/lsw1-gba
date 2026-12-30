@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct Node {
     struct Node *next;
     unsigned int unk04;
@@ -11,9 +13,6 @@ struct Node {
     unsigned char unk5C[0xD4 - 0x5C];
     unsigned int unkD4;
 };
-void sub_08001E64(void *arg0);
-void sub_08002B50(void *arg0);
-void sub_08003F40(void *arg0);
 void sub_0800263C(struct Node **pp)
 {
     struct Node *n = *pp;

@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct Sub140E8A {
     char pad[112];
     signed char f0;

@@ -1,4 +1,5 @@
-unsigned char *sub_0800EC24(unsigned char *p, int d);
+#include "functions.h"
+
 int sub_0800EF10(int a0, int a1, int a2, unsigned char *a3, int flags);
 
 int sub_0800EE40(int a, int b, int c, int d, unsigned char **e, int f, int *g)

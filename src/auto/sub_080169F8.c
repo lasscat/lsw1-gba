@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct UnkStruct_080169F8_Data
 {
     unsigned char unk00[0x06];

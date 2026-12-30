@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct Block
 {
     struct Block *prev;
@@ -15,7 +17,6 @@ struct Slot
 extern struct Slot gUnknown_0300367C[];
 extern unsigned int gUnknown_03003688;
 
-int sub_080139C4(void *arg0, int arg1);
 void sub_080139FC(struct Block *a, struct Block *b);
 void sub_08013A28(struct Block *a, struct Block *b);
 void sub_08013ADC(struct Block *a, int b);

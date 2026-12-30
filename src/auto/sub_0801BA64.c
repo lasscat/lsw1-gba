@@ -1,7 +1,7 @@
+#include "functions.h"
+
 struct AY { int x; int y; };
 struct XY { int y; int z; };
-void sub_0801B574(int a, int b, int c, int d, int e);
-void sub_0801A554(int a, int b, int c, int d);
 void sub_0801BA64(int a0, struct AY ay, struct XY s)
 {
     int t;

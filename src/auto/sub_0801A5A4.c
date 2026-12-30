@@ -1,4 +1,4 @@
-void sub_080136AC(void *arg);
+#include "functions.h"
 
 extern unsigned int gUnknown_03004E54;
 extern unsigned int gUnknown_03004E58;

@@ -1,3 +1,5 @@
+#include "functions.h"
+
 void sub_08000D7C(void *arg0, int arg1, int arg2)
 {
     ((int *)arg0)[3] = arg1;

@@ -1,12 +1,7 @@
-extern int sub_08005AE8(int, void *, unsigned short, unsigned short, int, int);
-extern int sub_08005B3C(int, void *, unsigned short, unsigned short, int, int);
+#include "functions.h"
+
 extern void sub_080068B4(int, int, int, unsigned short);
-extern void sub_08005870(int, int, int, int, int, int);
 extern void sub_0801BEB8(int);
-extern int sub_08011F3C(int *, unsigned int, unsigned int, unsigned int, int);
-extern void sub_08006AF0(int, int, int);
-extern void sub_08013DB4(unsigned int);
-extern void sub_0802A194(int, int *);
 
 extern unsigned int gUnknown_0300368C[];
 struct Input { unsigned int pad; unsigned short keys; };

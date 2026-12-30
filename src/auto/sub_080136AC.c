@@ -1,8 +1,8 @@
+#include "functions.h"
+
 // unknown
 
 void sub_08013A54(void *, void *);
-void sub_08013B28(void *, void *);
-void sub_08013B7C(void *, void *);
 
 void sub_080136AC(void *arg)
 {

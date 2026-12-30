@@ -1,6 +1,7 @@
+#include "functions.h"
+
 extern void sub_08000F78(void *arg0, int arg1, int arg2, int arg3);
 extern void sub_080068B4(int a, int b, int c, unsigned short d);
-extern void sub_08029308(void *arg0);
 
 struct Obj {
     unsigned char pad[0x96];

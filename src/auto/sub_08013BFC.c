@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct S08013BFC {
     int a[6];
 };
@@ -5,7 +7,6 @@ extern struct S08013BFC gUnknown_0300368C;
 extern struct S08013BFC gUnknown_030036A4;
 extern struct S08013BFC gUnknown_030036BC;
 extern unsigned char gUnknown_03004980[];
-void sub_08013DB4(unsigned int arg0);
 
 void sub_08013BFC(void)
 {

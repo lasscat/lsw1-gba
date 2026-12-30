@@ -1,3 +1,5 @@
+#include "functions.h"
+
 typedef void (*Func)(void);
 
 struct S125B4 {
@@ -7,8 +9,6 @@ struct S125B4 {
 };
 
 extern struct S125B4 *gUnknown_030034A4;
-
-void sub_08012A3C(void);
 
 void sub_080125B4(Func f)
 {

@@ -1,5 +1,6 @@
+#include "functions.h"
+
 void *sub_0801D0AC(const char *a);
-extern void *sub_0801D35C(void *r0);
 void sub_0801D514(void *arg0, int arg1, short arg2, short arg3, int flags);
 
 struct S0802D408 {

@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct Node
 {
     unsigned char unk00[0x58];

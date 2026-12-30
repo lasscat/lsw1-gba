@@ -1,3 +1,5 @@
+#include "functions.h"
+
 void sub_08022D18(void *arg0)
 {
     int *p = (int *)arg0;

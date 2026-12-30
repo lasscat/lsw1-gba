@@ -1,4 +1,4 @@
-int sub_0802CAE0(int arg0, int arg1);
+#include "functions.h"
 
 int sub_0802CB20(int arg0)
 {

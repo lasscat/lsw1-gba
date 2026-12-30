@@ -1,3 +1,5 @@
+#include "functions.h"
+
 extern unsigned char gUnknown_0300332C[];
 
 void sub_0801177C(unsigned int val)

@@ -1,6 +1,6 @@
+#include "functions.h"
+
 extern void sub_080004C0(void *);
-extern void sub_08018840(unsigned short, unsigned int);
-extern void sub_0801C2CC(void);
 extern unsigned int gUnknown_03006AFC[];
 extern unsigned int gUnknown_030024EC;
 

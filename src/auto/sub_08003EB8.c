@@ -1,3 +1,5 @@
+#include "functions.h"
+
 void sub_08003EB8(void *a, int b, int c)
 {
     int r1;

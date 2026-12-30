@@ -1,3 +1,5 @@
+#include "functions.h"
+
 void sub_08000F78(int *arg0, int arg1, int arg2, int arg3);
 struct U080226AC { int *v[5]; };
 extern struct U080226AC *gUnknown_030069F4;

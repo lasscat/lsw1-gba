@@ -1,10 +1,10 @@
+#include "functions.h"
+
 struct Sub08020D38Ctx {
     char _00[0x64];
     int unk64;
 };
 
-void sub_080186A8(unsigned short a, unsigned short b);
-extern void sub_08031644(int, int);
 extern int gUnknown_030069DC;
 extern unsigned char gUnknown_030069E4;
 extern struct Sub08020D38Ctx *gUnknown_030069D8;

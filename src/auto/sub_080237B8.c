@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct Obj {
     unsigned char pad0[0x58];
     unsigned int flags;

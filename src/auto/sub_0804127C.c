@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct UnkStruct_0803F544 {
     unsigned int unk0;
     unsigned int unk4;
@@ -8,8 +10,6 @@ struct UnkStruct_0803F544 {
     unsigned char unkD;
     unsigned char unkE;
 };
-
-void sub_0803F544(struct UnkStruct_0803F544 *arg0, unsigned int arg1, unsigned int arg2);
 
 struct Sub4127C_Elem {
     struct UnkStruct_0803F544 *unk0;

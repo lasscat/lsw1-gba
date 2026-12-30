@@ -1,3 +1,5 @@
+#include "functions.h"
+
 extern int gUnknown_03004980[];
 void sub_08013828(void *arg0, int arg1, int arg2);
 

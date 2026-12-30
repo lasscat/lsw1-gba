@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct Obj35C3C {
     unsigned char pad00[0x0C];
     int x;
@@ -13,7 +15,6 @@ struct Obj35C3C {
 extern void sub_08000C7C(void *obj, void *a, void *b, int c);
 extern void sub_080020FC(void *obj, int val);
 extern void sub_080393C4(int obj, unsigned char val);
-extern int sub_0801419C(int x, int y);
 extern unsigned char gUnknown_08055F60[];
 extern unsigned char gUnknown_08327F94[];
 

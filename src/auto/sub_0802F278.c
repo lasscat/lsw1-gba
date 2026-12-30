@@ -1,5 +1,6 @@
+#include "functions.h"
+
 extern unsigned char gUnknown_080534EC[];
-int sub_08017400(int a, int b);
 
 int sub_0802F278(int x)
 {

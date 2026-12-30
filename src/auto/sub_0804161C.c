@@ -1,3 +1,5 @@
+#include "functions.h"
+
 void sub_0802D4B4(int a, int b, int c);
 
 struct S4161C {

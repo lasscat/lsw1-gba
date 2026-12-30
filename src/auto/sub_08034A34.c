@@ -1,3 +1,5 @@
+#include "functions.h"
+
 void sub_08034A34(void *arg)
 {
     unsigned char *p = (unsigned char *)arg + 0xb3;

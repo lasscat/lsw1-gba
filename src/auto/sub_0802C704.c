@@ -1,6 +1,7 @@
+#include "functions.h"
+
 extern unsigned char gUnknown_03006B1C[];
 void *sub_08047910(void *dest, unsigned char val, unsigned int len);
-void sub_0802C8B4(void);
 
 void sub_0802C704(void)
 {

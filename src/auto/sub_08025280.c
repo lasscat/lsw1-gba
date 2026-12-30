@@ -1,4 +1,5 @@
-int sub_08017400(int a, int b);
+#include "functions.h"
+
 int sub_0803D654(int a, int b);
 extern int gUnknown_0300340C;
 

@@ -1,5 +1,6 @@
+#include "functions.h"
+
 extern unsigned short gUnknown_03003430[];
-extern int sub_0801123C(void);
 extern int sub_0802B2A0(void *p);
 
 typedef struct {

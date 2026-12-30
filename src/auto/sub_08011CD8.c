@@ -1,3 +1,5 @@
+#include "functions.h"
+
 extern unsigned short gUnknown_03003430[];
 
 void sub_08011CD8(void)

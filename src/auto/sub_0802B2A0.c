@@ -1,3 +1,5 @@
+#include "functions.h"
+
 typedef struct Obj Obj;
 struct Obj {
     Obj *next;
@@ -33,12 +35,7 @@ extern Ent gUnknown_0805171C[];
 
 extern unsigned int sub_08013254(unsigned int, unsigned int, unsigned int, unsigned int);
 extern int sub_0802B75C(void *);
-extern int sub_0802BA14(void *);
-extern int sub_0802B6B0(void *);
-extern int sub_080015E0(unsigned int a, unsigned int b, unsigned int c, unsigned int d, int e);
 extern void sub_0802E2CC(void *);
-extern void sub_08000F50(void *);
-extern void sub_08002138(void *, unsigned int);
 extern void sub_080020FC(void *, int);
 extern void *sub_08033374(int, int);
 extern int sub_0801BEB8(int);

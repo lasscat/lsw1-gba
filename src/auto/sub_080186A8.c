@@ -1,3 +1,5 @@
+#include "functions.h"
+
 extern unsigned short gUnknown_030049D8[];
 extern unsigned short gUnknown_030049E0[];
 

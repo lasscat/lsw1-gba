@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct Unknown
 {
     unsigned char unk00[0xde];
@@ -5,7 +7,6 @@ struct Unknown
 };
 
 extern int sub_08013254(int, int, int, int);
-extern int sub_08012F1C(int, int);
 
 void sub_08000FA4(int *arg0, int arg1, int arg2, int arg3)
 {

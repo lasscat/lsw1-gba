@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct Sub0801EE48Inner {
     unsigned short unk0;
     unsigned short unk2;
@@ -15,8 +17,6 @@ struct Sub0801EE48Outer {
 };
 
 extern struct Sub0801EE48Outer gUnknown_03006924[];
-
-extern int sub_0801346C(int a, int b);
 
 void sub_0801EE48(int a)
 {

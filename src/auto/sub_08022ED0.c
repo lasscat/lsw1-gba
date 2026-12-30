@@ -1,10 +1,4 @@
-extern void sub_08005674(int arg0);
-extern void sub_08013DB4(unsigned int arg0);
-extern void sub_080187F8(unsigned short a, int b);
-extern void sub_08018840(unsigned short, unsigned int);
-extern void sub_08022FD8(int a);
-extern void sub_08031644(int, int);
-extern int sub_080316D4(int idx);
+#include "functions.h"
 
 extern unsigned int gUnknown_0300368C[];
 extern unsigned char gUnknown_03006B1C[];

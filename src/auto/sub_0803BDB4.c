@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct Obj3BDB4 {
     char pad0[0xC];
     int unkC;
@@ -47,22 +49,10 @@ extern unsigned char gUnknown_08047FE4[];
 extern int gUnknown_08057A1C[];
 
 extern void *sub_08000234(void);
-extern void sub_08000844(void *obj);
 extern void sub_08000AD4(void *arg0, int arg1, int arg2);
-extern void sub_08000B04(void *arg0, int arg1, unsigned char arg2);
-extern void sub_08000D7C(void *arg0, int arg1, int arg2);
 extern void sub_08000F24(void *p);
-extern void sub_08002138(void *, unsigned int);
-extern void sub_080091B8(void);
 extern void sub_08009F98(int a, int b, int c);
-extern int sub_0801419C(int x, int y);
-extern void sub_080144F4(void *arg0);
-extern void sub_0803733C(void);
 extern void sub_08036AF0(unsigned int obj, unsigned int val);
-extern void sub_08038128(void *a, unsigned int b, int c);
-extern void sub_08039538(void *arg);
-extern int sub_0803BD68(int);
-extern void sub_0803BF94(void *obj);
 
 void *sub_0803BDB4(int a, int x, int y, int dir, int mode, int c, int d, int e, int f)
 {

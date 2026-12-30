@@ -1,3 +1,5 @@
+#include "functions.h"
+
 extern void sub_08000FA4(void *r0, int r1, int r2, int r3);
 extern unsigned char *gUnknown_030069D8;
 

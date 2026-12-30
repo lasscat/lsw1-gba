@@ -1,3 +1,5 @@
+#include "functions.h"
+
 extern unsigned int gUnknown_03003250[];
 
 void sub_0800F548(unsigned int *dst, int n, int c)

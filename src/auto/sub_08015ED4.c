@@ -1,3 +1,5 @@
+#include "functions.h"
+
 typedef struct { unsigned char pad[58]; unsigned short unk3a; } Item;
 typedef struct { unsigned char pad[40]; Item **tbl[4]; unsigned char cnt[16]; } Mgr;
 extern Mgr gUnknown_03004920;

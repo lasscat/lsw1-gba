@@ -1,4 +1,5 @@
-int sub_08004A5C(unsigned int, unsigned int);
+#include "functions.h"
+
 void sub_08036AF0(unsigned int, unsigned int);
 
 struct unk {

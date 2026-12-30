@@ -1,5 +1,4 @@
-extern void sub_0800EABC(int, int, int, int);
-extern void sub_0801D4A8(int, int);
+#include "functions.h"
 
 struct S069F0 {
     int unk0;

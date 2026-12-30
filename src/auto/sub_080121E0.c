@@ -1,7 +1,6 @@
-extern unsigned int gUnknown_03003430[];
+#include "functions.h"
 
-unsigned int sub_0801346C(unsigned int, unsigned int);
-unsigned int sub_08013490(unsigned int, unsigned int, unsigned int *);
+extern unsigned int gUnknown_03003430[];
 
 void sub_080121E0(unsigned int a, unsigned int b, unsigned int c, unsigned int d)
 {

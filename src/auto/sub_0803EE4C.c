@@ -1,8 +1,6 @@
-/* Placeholder names: the structs and the meaning of the flag bits are not known yet. */
+#include "functions.h"
 
-extern void *sub_08004A14(unsigned char a, unsigned char b);
-extern void sub_08004458(unsigned char a, unsigned char b);
-extern void sub_08000D00(void *arg0, int arg1);
+/* Placeholder names: the structs and the meaning of the flag bits are not known yet. */
 
 struct Entry
 {

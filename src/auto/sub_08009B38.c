@@ -1,8 +1,7 @@
+#include "functions.h"
+
 extern int sub_08008948(void *a, void *b);
-extern unsigned int sub_080097F0(void *a, void *b);
-extern void sub_08009A28(void *obj, int val);
 extern void sub_080020FC(void *obj, int val);
-extern void *sub_08001734(void);
 
 struct Obj {
     unsigned char pad0[0x40];

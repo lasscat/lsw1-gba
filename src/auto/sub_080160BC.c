@@ -1,4 +1,5 @@
-extern void *sub_08012BDC(void *, void *, int);
+#include "functions.h"
+
 extern char gUnknown_03004934[];
 
 void *sub_080160BC(void)

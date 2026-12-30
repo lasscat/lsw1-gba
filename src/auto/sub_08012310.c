@@ -1,4 +1,4 @@
-int sub_08011FC4(int *counter, unsigned int limit, unsigned int value, unsigned int flag, int index);
+#include "functions.h"
 
 extern unsigned int gUnknown_03003430[];
 

@@ -1,5 +1,6 @@
+#include "functions.h"
+
 extern unsigned int gUnknown_030031C4;
-extern unsigned int sub_08004A5C(unsigned char, unsigned char);
 
 struct Unk_0800B524
 {

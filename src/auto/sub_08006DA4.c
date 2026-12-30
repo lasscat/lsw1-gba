@@ -1,3 +1,5 @@
+#include "functions.h"
+
 typedef struct {
     unsigned char _00[0x28];
     int unk28;

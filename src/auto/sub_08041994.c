@@ -1,8 +1,8 @@
+#include "functions.h"
+
 extern unsigned char gUnknown_0300332C[];
 extern unsigned int gUnknown_0300340C;
 extern unsigned int gUnknown_080715B4[];
-extern int sub_08047BE4(int arg0, int arg1);
-extern void sub_0803F544(void *arg0, unsigned int arg1, unsigned int arg2);
 
 struct Sub08041994 {
     unsigned char unk0;

@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct UnkStruct_0802D3AC {
     unsigned int unk0;
     unsigned int unk4;
@@ -26,10 +28,7 @@ struct Sub0804144C {
     void *unk18;
 };
 
-extern struct UnkStruct_0802D3AC *sub_0802D3AC(unsigned int arg0, unsigned int arg1, unsigned int arg2, unsigned int arg3, unsigned int arg4);
 extern unsigned short gUnknown_03006B1C[];
-extern void sub_080414F4(unsigned int arg0, void *arg1, int arg2);
-extern void sub_08041550(struct S41550 *p);
 
 extern const unsigned char gUnknown_08070350[];
 extern const unsigned char gUnknown_080703A4[];

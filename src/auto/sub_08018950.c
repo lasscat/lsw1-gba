@@ -1,4 +1,4 @@
-extern void sub_080188B8(void);
+#include "functions.h"
 
 void sub_08018950(unsigned short r0)
 {

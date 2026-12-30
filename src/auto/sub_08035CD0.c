@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct Sub35CD0 {
     int unk00[3];
     int unk0C;

@@ -1,6 +1,6 @@
-void sub_0800EABC(int a, int b, int c, int d);
+#include "functions.h"
+
 void *sub_0801D0AC(const char *a);
-int sub_0800EE40(int a, int b, int c, int d, unsigned char **e, int f, int *g);
 
 void sub_08023078(int a0)
 {

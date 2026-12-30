@@ -1,6 +1,7 @@
+#include "functions.h"
+
 extern unsigned char gUnknown_03006B1C[];
 extern void sub_080020FC(struct unk *obj, int val);
-extern int sub_08017400(int a, int b);
 
 struct unk {
     unsigned char pad0[0xE1];

@@ -1,3 +1,5 @@
+#include "functions.h"
+
 typedef struct {
     unsigned char pad[0xa];
     unsigned short flags[5];
@@ -7,7 +9,6 @@ typedef struct {
 } Unk;
 
 extern Unk gUnknown_03003430;
-extern void sub_08011F3C(unsigned int *, unsigned int, unsigned int, unsigned int, unsigned int);
 
 unsigned int sub_08012134(unsigned int a, unsigned int b, unsigned int c)
 {

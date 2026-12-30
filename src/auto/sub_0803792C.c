@@ -1,3 +1,5 @@
+#include "functions.h"
+
 void sub_0803792C(unsigned char *p)
 {
     unsigned int a;

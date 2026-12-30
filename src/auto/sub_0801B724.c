@@ -1,5 +1,6 @@
+#include "functions.h"
+
 extern unsigned int gUnknown_030049F0[];
-void sub_08007AA8(int *a, int b);
 void sub_080079AC(int *a, int *b, unsigned int c, unsigned int d);
 struct Pair { int x; int y; };
 struct Pair sub_0801B724(void)

@@ -1,4 +1,4 @@
-extern char *sub_08020B40(unsigned int a);
+#include "functions.h"
 
 typedef struct {
     unsigned char pad[0x74];

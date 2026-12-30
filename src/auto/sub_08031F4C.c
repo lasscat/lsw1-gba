@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct unk_sub6 {
     unsigned short unk00[3];
     unsigned short value;
@@ -18,12 +20,8 @@ struct unk {
     unsigned char unkE3;
 };
 
-extern void sub_0802AF4C(void *arg0);
-extern void sub_08037798(struct unk *obj, int val);
 extern void sub_080020FC(struct unk *obj, int val);
-extern void sub_0802A758(struct unk *obj, int val);
 extern void sub_08036AF0(unsigned int obj, unsigned int val);
-extern void sub_0803ABE0(struct unk *obj);
 
 void sub_08031F4C(struct unk *arg0)
 {

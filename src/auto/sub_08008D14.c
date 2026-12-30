@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct P {
     int x;
     int y;
@@ -37,12 +39,9 @@ extern unsigned char gUnknown_03006B1C[];
 extern void sub_080020FC(struct Obj *obj, int val);
 extern int sub_08008948(void *arg0, void *arg1);
 extern int sub_080130D4(struct P p);
-extern void sub_080310A0(struct Obj *obj, int a, int b);
 extern void *sub_08033374(struct Obj *a, int b);
-extern void sub_08037BCC(void *arg0, int arg1, int arg2);
 extern void sub_080393C4(struct Obj *a, unsigned char b);
 extern void sub_08043664(struct Obj *a, struct Obj *b);
-extern void sub_080436FC(struct Obj *a, struct Obj *b);
 
 static inline int Abs(int x)
 {

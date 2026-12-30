@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct Param {
     unsigned char unk00[4];
     unsigned char unk04;
@@ -41,8 +43,6 @@ struct Entry {
 extern unsigned char gUnknown_0300332C[];
 extern struct Entry gUnknown_03002DEC[];
 extern unsigned int gUnknown_030031C4;
-extern unsigned int sub_08004A5C(unsigned char, unsigned char);
-extern int sub_080133A0(short a);
 
 void sub_0800B9F0(struct Param *a)
 {

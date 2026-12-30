@@ -1,3 +1,5 @@
+#include "functions.h"
+
 void sub_080393C4(int, unsigned char);
 
 void sub_0801167C(void *r0)

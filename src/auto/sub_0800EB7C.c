@@ -1,7 +1,7 @@
+#include "functions.h"
+
 extern unsigned char gUnknown_03002D12[];
 extern unsigned int gUnknown_03003250[];
-
-int sub_0800F7D0(int, int);
 
 int sub_0800EB7C(unsigned char *p)
 {

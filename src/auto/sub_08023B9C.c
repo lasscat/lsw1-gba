@@ -1,5 +1,6 @@
+#include "functions.h"
+
 void sub_08000F78(int *arg0, int arg1, int arg2, int arg3);
-void sub_08023B24(int *arg0);
 void sub_08023C84(void);
 
 typedef struct

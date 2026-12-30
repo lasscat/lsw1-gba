@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct Par;
 struct Obj
 {

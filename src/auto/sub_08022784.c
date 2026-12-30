@@ -1,4 +1,5 @@
-void sub_08000D7C(void *arg0, int arg1, int arg2);
+#include "functions.h"
+
 extern int gUnknown_0804CB7C[];
 
 struct Obj {

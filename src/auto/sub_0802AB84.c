@@ -1,4 +1,4 @@
-void sub_0802ABAC(void *a0, void *a1, void *a2);
+#include "functions.h"
 
 void sub_0802AB84(void *arg0)
 {

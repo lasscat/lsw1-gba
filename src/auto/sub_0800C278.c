@@ -1,6 +1,6 @@
-extern unsigned char gUnknown_03006B1C[];
+#include "functions.h"
 
-extern int sub_08017400(int, int);
+extern unsigned char gUnknown_03006B1C[];
 
 struct Sub0800C278 {
     char _0[4];

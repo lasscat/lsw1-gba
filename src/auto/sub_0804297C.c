@@ -1,6 +1,6 @@
-extern unsigned char gUnknown_03006B1C[];
+#include "functions.h"
 
-unsigned int sub_0802CC4C(int arg0);
+extern unsigned char gUnknown_03006B1C[];
 
 int sub_0804297C(void)
 {

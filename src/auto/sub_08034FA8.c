@@ -1,6 +1,5 @@
-extern int sub_08017400(int a, int b);
-extern void sub_08003E78(void *p, unsigned short a, int b, int c);
-extern void sub_08003E38(void *p, unsigned short a, int b, int c);
+#include "functions.h"
+
 extern unsigned int gUnknown_0300332C[];
 
 void sub_08034FA8(unsigned char *p)

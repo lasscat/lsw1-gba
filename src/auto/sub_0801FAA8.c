@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct TableEntry {
     char pad[8];
     unsigned short unk8;
@@ -13,8 +15,6 @@ struct MainObj {
 
 extern struct MainObj *gUnknown_0300699C;
 extern struct TableEntry gUnknown_0804C7A8[];
-extern void sub_08000D7C(void *arg0, int arg1, int arg2);
-extern void sub_0801F8BC(void);
 
 void sub_0801FAA8(void)
 {

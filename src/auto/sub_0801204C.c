@@ -1,7 +1,6 @@
-extern unsigned short gUnknown_03003430[];
+#include "functions.h"
 
-int sub_08011EC4(int *counter, unsigned int limit, unsigned int value, unsigned int flag,
-                unsigned int mask0, unsigned int mask1, unsigned int mask2);
+extern unsigned short gUnknown_03003430[];
 
 int sub_0801204C(int *counter, unsigned int limit, unsigned int value, unsigned int flag, int index)
 {

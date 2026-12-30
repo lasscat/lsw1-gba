@@ -1,17 +1,6 @@
-extern void sub_0801E458(unsigned char a);
-extern void sub_0800554C(unsigned short mode);
-extern void sub_08005648(unsigned short a);
-extern void sub_080054F4(unsigned char a);
-extern void sub_0802534C(void);
-extern int sub_08005DCC(unsigned char *a, int b, int c);
-extern void sub_080053D4(unsigned int a, unsigned int b);
-extern void sub_08005674(int arg0);
-extern void sub_08006AF0(int a, int b, int c);
+#include "functions.h"
+
 extern void sub_08009F98(int a, int b, int c);
-extern void sub_0801C210(int a);
-extern void sub_08046784(unsigned int a, unsigned int b);
-extern void sub_08029D14(void);
-extern void sub_080187F8(unsigned short a, int b);
 
 extern unsigned int gUnknown_03006AFC[];
 extern void *gUnknown_030069F4;

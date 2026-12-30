@@ -1,4 +1,4 @@
-int sub_08009F40(int a, int b, int c);
+#include "functions.h"
 
 int sub_08005DCC(unsigned char *a, int b, int c)
 {

@@ -1,4 +1,4 @@
-int sub_080177BC(void);
+#include "functions.h"
 
 int sub_08017400(int a, int b)
 {

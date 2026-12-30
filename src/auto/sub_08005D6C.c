@@ -1,3 +1,5 @@
+#include "functions.h"
+
 int sub_08005D6C(int x, unsigned char *a)
 {
     int ret = 0;

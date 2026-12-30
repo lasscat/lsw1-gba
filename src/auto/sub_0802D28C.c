@@ -1,6 +1,6 @@
-void *sub_080001F8(int arg0);
+#include "functions.h"
+
 void sub_08000BF4(void *arg0, unsigned int arg1);
-void sub_08000D7C(void *arg0, int arg1, int arg2);
 
 void *sub_0802D28C(int arg0, int arg1, int arg2, int arg3)
 {

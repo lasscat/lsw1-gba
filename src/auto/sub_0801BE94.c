@@ -1,4 +1,4 @@
-extern int sub_0804690C(int arg);
+#include "functions.h"
 
 int sub_0801BE94(int arg)
 {

@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct Sub42328
 {
     unsigned char unk00[0x58];

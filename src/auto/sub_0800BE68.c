@@ -1,4 +1,5 @@
-extern void sub_0800BF14(unsigned char, unsigned char, unsigned char, unsigned char, unsigned char, unsigned char, unsigned char);
+#include "functions.h"
+
 extern unsigned char gUnknown_03006B1C[];
 static inline unsigned char *shifted(unsigned char *b)
 {

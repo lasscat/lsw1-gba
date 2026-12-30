@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct Param {
     unsigned char unk00[4];
     unsigned short unk04;

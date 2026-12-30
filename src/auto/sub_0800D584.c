@@ -1,12 +1,12 @@
+#include "functions.h"
+
 struct unk {
     unsigned char pad0[0xe2];
     unsigned char unk0e2;
     unsigned char unk0e3;
 };
 
-extern unsigned int sub_08004A5C(unsigned char, unsigned char);
 void sub_080020FC(struct unk *obj, int val);
-void sub_08000F50(void *arg);
 
 void sub_0800D584(void *arg)
 {

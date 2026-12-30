@@ -1,4 +1,5 @@
-extern void sub_08016108(void *);
+#include "functions.h"
+
 extern char gUnknown_03004920[];
 
 struct Node {

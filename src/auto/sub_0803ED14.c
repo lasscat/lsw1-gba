@@ -1,6 +1,5 @@
-extern void *sub_08004A14(unsigned char a, unsigned char b);
-extern void sub_08004458(unsigned char a, unsigned char b);
-extern void sub_08000D00(void *arg0, int arg1);
+#include "functions.h"
+
 extern unsigned char gUnknown_0807025F[];
 
 struct Entry

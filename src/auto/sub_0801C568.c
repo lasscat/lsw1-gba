@@ -1,3 +1,5 @@
+#include "functions.h"
+
 extern volatile unsigned short gUnknown_04000208;
 extern volatile unsigned short gUnknown_04000200;
 

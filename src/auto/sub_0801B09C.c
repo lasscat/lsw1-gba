@@ -1,3 +1,5 @@
+#include "functions.h"
+
 extern unsigned int gUnknown_03004E10[];
 
 void sub_0801B09C(unsigned int *arg0)

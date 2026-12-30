@@ -1,8 +1,6 @@
-void sub_0800E9B4(unsigned int a);
-void sub_0800EABC(int a, int b, int c, int d);
+#include "functions.h"
+
 void *sub_0801D0AC(const char *a);
-int sub_0800ECF4(int a0, int a1, int a2, int a3, int a4, unsigned char **a5, int a6);
-int sub_0800EE40(int a, int b, int c, int d, unsigned char **e, int f, int *g);
 
 extern const unsigned int gUnknown_0804EB08;
 

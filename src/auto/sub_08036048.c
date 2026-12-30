@@ -1,13 +1,10 @@
+#include "functions.h"
+
 struct Obj {
     unsigned char pad[0xC];
     int fC;
     int f10;
 };
-
-extern int sub_08017400(int a, int b);
-extern int sub_0802A8E0(void *obj, int *p, int arg2);
-extern void sub_08035F20(void *obj);
-extern void sub_08036140(void *obj, int a, int b);
 
 extern const unsigned char gUnknown_0804BA04[];
 

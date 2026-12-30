@@ -1,10 +1,10 @@
+#include "functions.h"
+
 extern unsigned char gUnknown_030033EC[];
 extern unsigned int gUnknown_03006A00[];
 extern unsigned char gUnknown_03006B1C[];
 void *sub_08013828(void *dst, void *src, unsigned int n);
 typedef unsigned int u32;
-void sub_08013DEC(u32 arg0, u32 arg1, u32 arg2);
-void sub_0802C140(void);
 void sub_0802E610(int);
 
 void sub_08021980(void)

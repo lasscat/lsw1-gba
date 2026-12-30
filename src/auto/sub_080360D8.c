@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct Obj {
     unsigned char pad0[0x5F];
     unsigned char f5F;
@@ -10,7 +12,6 @@ struct Obj {
     unsigned char f11E;
 };
 
-extern int sub_08017400(int a, int b);
 extern void sub_080020FC(struct Obj *obj, int val);
 
 void sub_080360D8(struct Obj *obj)

@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct Node
 {
     unsigned char unk00[0x58];
@@ -7,8 +9,6 @@ struct Node
     unsigned char unk94[0x5C];
     unsigned short unkF0;
 };
-
-void sub_080093B8(void *arg0, void *arg1);
 
 void sub_08035190(struct Node *node)
 {

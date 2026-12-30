@@ -1,4 +1,4 @@
-extern unsigned int sub_08017830(void);
+#include "functions.h"
 
 unsigned int sub_080175D0(unsigned short arg)
 {

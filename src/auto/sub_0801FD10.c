@@ -1,14 +1,10 @@
+#include "functions.h"
+
 extern int gUnknown_0300368C[];
 extern int gUnknown_030069A4;
 extern unsigned short gUnknown_03003430[];
 extern int gUnknown_030036BC[];
 extern int gUnknown_03006A00[];
-
-int sub_08011F80(int *counter, unsigned int limit, unsigned int value, unsigned int flag, int index);
-void sub_08000D7C(void *arg0, int arg1, int arg2);
-void sub_0801FE24(void);
-void sub_08029DEC(void);
-void sub_08013DEC(unsigned int arg0, unsigned int arg1, unsigned int arg2);
 
 void sub_0801FD10(void)
 {

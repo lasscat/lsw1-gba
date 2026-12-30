@@ -1,4 +1,4 @@
-void sub_08017A20(void *src, int len);
+#include "functions.h"
 
 void sub_0802C164(void *arg0)
 {

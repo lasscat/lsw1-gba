@@ -1,3 +1,5 @@
+#include "functions.h"
+
 extern unsigned char gUnknown_08E08B9C[];
 extern unsigned char gUnknown_08052182[];
 extern unsigned char gUnknown_03000158[];
@@ -18,7 +20,6 @@ struct Slots {
 };
 extern struct Slots *gUnknown_030072F8;
 
-extern int sub_08005B3C(int a, void *b, unsigned short c, unsigned short d, int e, int f);
 extern void sub_08009F98(int a, int b, int c);
 extern void *sub_0802D28C(int arg0, int arg1, int arg2, int arg3);
 

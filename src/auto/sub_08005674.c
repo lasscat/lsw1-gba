@@ -1,4 +1,4 @@
-void sub_080056C8(int arg0, unsigned short arg1, unsigned short arg2);
+#include "functions.h"
 
 void sub_08005674(int arg0)
 {

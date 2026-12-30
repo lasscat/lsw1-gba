@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct S03004980
 {
     int unk_00;
@@ -22,11 +24,6 @@ struct S03004980
 };
 
 extern struct S03004980 gUnknown_03004980;
-
-void sub_08017948(void);
-void sub_0802C2F8(void);
-int sub_08047BE4(int, int);
-unsigned short sub_08018028(const unsigned short *arr, int count);
 
 void sub_08017C38(void)
 {

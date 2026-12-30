@@ -1,3 +1,5 @@
+#include "functions.h"
+
 extern void sub_080020FC(void *obj, int val);
 
 void sub_080371D8(void *obj)

@@ -1,3 +1,5 @@
+#include "functions.h"
+
 extern void *sub_0801D0AC(const char *a);
 extern int sub_0800EF10(int a, int b, int c, const char *text, int mode);
 extern unsigned char gUnknown_03006DB6;

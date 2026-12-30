@@ -1,7 +1,7 @@
+#include "functions.h"
+
 struct P { int x; int y; };
 extern int sub_080130D4(struct P p);
-extern void sub_08047410(void *, int);
-extern void sub_08047414(void *, int, int);
 extern int sub_08013254(struct P, int, int);
 extern int gUnknown_03002E14[];
 int sub_0801CB9C(struct P p, void *obj)

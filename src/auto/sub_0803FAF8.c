@@ -1,3 +1,5 @@
+#include "functions.h"
+
 void *sub_0802D28C(int arg0, int arg1, int arg2, int arg3);
 void sub_08000C7C(void *arg0, void *arg1, void *arg2, int arg3);
 void sub_08009F98(int a, int b, int c);

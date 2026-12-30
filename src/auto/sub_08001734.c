@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct Sub {
     unsigned char pad[92];
     unsigned char flag;

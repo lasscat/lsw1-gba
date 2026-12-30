@@ -1,3 +1,5 @@
+#include "functions.h"
+
 typedef struct {
     void *p0;
     int f4;
@@ -13,8 +15,6 @@ typedef struct {
     unsigned char unk00[12];
     unsigned short arr[64];
 } Data;
-
-int sub_080026B4(void *arg0, void *arg1, unsigned char arg2);
 
 void sub_080011FC(Main *arg0, unsigned int *arg1, unsigned int arg2)
 {

@@ -1,4 +1,4 @@
-void sub_0800F340(const char *str, int idx);
+#include "functions.h"
 
 void sub_0800F380(const char *str)
 {

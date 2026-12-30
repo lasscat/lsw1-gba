@@ -1,3 +1,5 @@
+#include "functions.h"
+
 void CpuSet(const void *src, void *dest, unsigned int count);
 extern unsigned char gUnknown_03002C54[];
 

@@ -1,3 +1,5 @@
+#include "functions.h"
+
 extern int *gUnknown_030034A4;
 extern unsigned int gUnknown_0300366C;
 

@@ -1,3 +1,5 @@
+#include "functions.h"
+
 void sub_08001D14(int a, int b, int *out)
 {
     int c = (int)((unsigned int)a >> 31);

@@ -1,3 +1,5 @@
+#include "functions.h"
+
 extern unsigned char gUnknown_03006B34[];
 
 typedef void (*TableFunc)(unsigned char *);

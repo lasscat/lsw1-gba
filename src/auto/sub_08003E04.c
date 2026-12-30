@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct Copy { unsigned int a, b, c; };
 
 void sub_08003E04(void *r0, void *r1)

@@ -1,11 +1,11 @@
+#include "functions.h"
+
 struct S3250 {
     unsigned char pad[24];
     int v24;
 };
 
 extern struct S3250 gUnknown_03003250;
-
-int sub_0800EE40(int a, int b, int c, int d, unsigned char **e, int f, int *g);
 
 int sub_0800EDD8(int a0, int a1, int a2, int a3, unsigned char *a4, int a5)
 {

@@ -1,3 +1,5 @@
+#include "functions.h"
+
 int sub_0800614C(unsigned int mode, unsigned short *dest, unsigned short *pal,
                 unsigned short tile, unsigned short attr, unsigned int x, unsigned int y)
 {

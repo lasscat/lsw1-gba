@@ -1,3 +1,5 @@
+#include "functions.h"
+
 typedef void (*Fn38128)(void *, unsigned int, int);
 
 struct Tbl38128A {

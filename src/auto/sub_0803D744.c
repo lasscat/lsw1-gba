@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct unk {
     unsigned char pad00[0xE8];
     void *slots[4];

@@ -1,4 +1,4 @@
-extern void sub_080315FC(int index);
+#include "functions.h"
 
 void sub_080315CC(void)
 {

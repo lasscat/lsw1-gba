@@ -1,5 +1,6 @@
+#include "functions.h"
+
 extern void **gUnknown_030034A4;
-extern void sub_08012A3C(void);
 
 void sub_08012500(void *arg)
 {

@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct S08006AA4 {
     char pad0[28];
     int f1C;

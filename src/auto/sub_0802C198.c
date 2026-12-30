@@ -1,6 +1,4 @@
-extern void sub_08017A20(void *src, int len);
-extern void sub_08017A6C(void *src, int len);
-extern void sub_0802C910(void);
+#include "functions.h"
 
 extern unsigned char gUnknown_03006B1C[];
 extern unsigned char gUnknown_03004980[];

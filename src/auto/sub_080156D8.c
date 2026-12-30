@@ -1,7 +1,7 @@
-extern unsigned int sub_08015930(unsigned int a);
+#include "functions.h"
+
 extern unsigned int sub_0801597C(unsigned int a);
 extern unsigned int sub_080159C8(unsigned int a);
-extern void sub_080158B4(unsigned int a, void *b, void *c);
 
 unsigned int sub_080156D8(void *arg0, void *arg1)
 {

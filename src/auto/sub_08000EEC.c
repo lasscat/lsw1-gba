@@ -1,3 +1,5 @@
+#include "functions.h"
+
 void sub_08000DA4(void *arg0, int arg1, int arg2);
 
 void sub_08000EEC(void *arg0, int arg1, int arg2)

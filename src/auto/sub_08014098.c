@@ -1,4 +1,4 @@
-extern void sub_080136AC(void *);
+#include "functions.h"
 
 extern void *gUnknown_0300376C;
 extern void *gUnknown_03003768;

@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct UnkStruct_0803F504 {
     unsigned int unk0;
     unsigned int unk4;

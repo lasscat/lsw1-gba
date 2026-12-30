@@ -1,3 +1,5 @@
+#include "functions.h"
+
 extern unsigned char gUnknown_030032D0[];
 
 void sub_0801D174(void *, void *);

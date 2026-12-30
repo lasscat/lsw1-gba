@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct S {
     int unk0;
     int unk4;

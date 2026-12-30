@@ -1,5 +1,4 @@
-void sub_0802E70C(int a, int b, int c, int d, int e, int f);
-void sub_0802F31C(unsigned char *p);
+#include "functions.h"
 
 void sub_0802B450(unsigned char *p)
 {

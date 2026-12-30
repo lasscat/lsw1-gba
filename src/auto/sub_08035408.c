@@ -1,6 +1,6 @@
+#include "functions.h"
+
 void sub_08000494(void *node);
-void sub_08000D00(void *arg0, int arg1);
-int sub_08047BE4(int, int);
 
 void sub_08035408(void *arg)
 {

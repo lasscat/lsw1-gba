@@ -1,6 +1,7 @@
+#include "functions.h"
+
 int sub_0800EB7C(int);
 int sub_0800EBF0(int);
-void sub_08000D7C(void *, int, int);
 
 void sub_0801D514(void *arg0, int arg1, short arg2, short arg3, int flags)
 {

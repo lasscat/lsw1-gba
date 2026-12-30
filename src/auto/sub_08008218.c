@@ -1,4 +1,4 @@
-extern void sub_08007B04(int a, unsigned char b, unsigned char c);
+#include "functions.h"
 
 struct Obj08218 {
     int unk0;

@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct S100 { unsigned char pad[5]; unsigned char v; unsigned char pad2[94]; };
 extern struct S100 gUnknown_03002C50[];
 

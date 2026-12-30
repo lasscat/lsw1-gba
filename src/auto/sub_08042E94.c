@@ -1,3 +1,5 @@
+#include "functions.h"
+
 void *sub_08000234(void *);
 void sub_08000BF4(void *, void *);
 extern void sub_08042F00(void);

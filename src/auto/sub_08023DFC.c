@@ -1,3 +1,5 @@
+#include "functions.h"
+
 extern unsigned char gUnknown_03006B1C[];
 struct Ui {
     char pad0[0x14];
@@ -15,13 +17,9 @@ extern struct Ui *gUnknown_030069FC;
 extern int gUnknown_080716D0[];
 extern const char *gUnknown_0804CBF0[];
 
-void sub_0800EABC(int a, int b, int c, int d);
 void sub_0800F454();
-void sub_0800F47C(int a);
 void *sub_0801D0AC(const char *a);
-void sub_0801D47C(void *r0, void *r1);
 void sub_0801D514(void *arg0, int arg1, short arg2, short arg3, int flags);
-int sub_0802CB20(int arg0);
 
 void sub_08023DFC(void)
 {

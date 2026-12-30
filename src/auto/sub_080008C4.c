@@ -1,4 +1,4 @@
-void sub_0801E658(unsigned short a, unsigned int b, unsigned char c);
+#include "functions.h"
 
 struct Item080008C4 {
     unsigned short a;

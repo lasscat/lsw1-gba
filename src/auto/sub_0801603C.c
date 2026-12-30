@@ -1,3 +1,5 @@
+#include "functions.h"
+
 typedef struct Node {
     struct Node *next;
     unsigned int unk04;
@@ -16,7 +18,6 @@ typedef struct Manager {
 } Manager;
 
 extern Manager gUnknown_03004920;
-extern void sub_08016000(int);
 
 void sub_0801603C(void)
 {

@@ -1,5 +1,6 @@
+#include "functions.h"
+
 extern void *sub_0800E81C(int, int);
-extern int sub_0800E8B0(void *);
 
 void sub_0800E534(int a, int b)
 {

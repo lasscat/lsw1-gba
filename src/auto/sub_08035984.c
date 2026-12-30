@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct unk35984
 {
     unsigned char unk00[0x0C];

@@ -1,3 +1,5 @@
+#include "functions.h"
+
 typedef struct {
     int unk0;
     char *unk4;
@@ -11,18 +13,9 @@ extern S0300368C gUnknown_0300368C;
 extern unsigned char gUnknown_08E328C8[];
 extern struct { int a; unsigned short keys; } gUnknown_03003430;
 
-extern void sub_08005674(int arg0);
-extern int sub_08005B3C(int a, void *b, unsigned short c, unsigned short d, int e, int f);
 extern void sub_080068B4(int a, int b, int c, short d);
-extern void sub_0800EABC(int a, int b, int c, int d);
-extern int sub_0800ECF4(int a0, int a1, int a2, int a3, int a4, unsigned char **a5, int a6);
-extern void sub_08013DB4(unsigned int arg0);
 extern void sub_0801BEB8(int);
 extern void *sub_0801D0AC(const char *a);
-extern void sub_0802D00C(void);
-extern void sub_0802D06C(void);
-extern void sub_0803FF4C(void);
-extern void sub_0803FFC8(void);
 
 void sub_0803FD80(void)
 {

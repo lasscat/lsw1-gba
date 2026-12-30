@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct unk {
     unsigned char pad00[0x58];
     unsigned int flags;

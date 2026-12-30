@@ -1,12 +1,10 @@
+#include "functions.h"
+
 extern unsigned int *gUnknown_03004E6C;
 extern unsigned int gUnknown_03004E34[];
 extern unsigned int gUnknown_03004E74[];
 extern unsigned int gUnknown_030049F0;
 extern unsigned char *gUnknown_03004E5C;
-
-unsigned int sub_0800DF9C(unsigned int *arg0);
-void *sub_08013538(int);
-void sub_0800DFFC(void *, void *);
 
 void sub_0801AB4C(unsigned int *arg0)
 {

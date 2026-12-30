@@ -1,4 +1,5 @@
-void sub_08005674(int arg0);
+#include "functions.h"
+
 void sub_08000F78(int *arg0, int arg1, int arg2, int arg3);
 struct Main {
     int *a[15];

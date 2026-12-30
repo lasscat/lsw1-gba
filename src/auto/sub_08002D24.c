@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct Node
 {
     unsigned char unk00[0x58];
@@ -8,8 +10,6 @@ struct Node
 
 extern struct Node *gUnknown_030024F8[];
 extern unsigned int gUnknown_03002730;
-
-void sub_08002FC0(struct Node *node);
 
 void sub_08002D24(void)
 {

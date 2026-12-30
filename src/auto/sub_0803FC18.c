@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct S0803FC18_Inner {
     int unk0[3];
     int x;

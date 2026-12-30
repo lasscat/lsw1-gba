@@ -1,3 +1,5 @@
+#include "functions.h"
+
 extern unsigned short gUnknown_03003430[];
 
 typedef struct Obj {
@@ -13,7 +15,6 @@ typedef struct Obj {
 } Obj;
 
 struct Obj *sub_0802AD08(struct Obj *p, unsigned int a, unsigned int b);
-int sub_080015E0(unsigned int a, unsigned int b, unsigned int c, unsigned int d, int e);
 
 void sub_080113CC(struct Obj *p)
 {

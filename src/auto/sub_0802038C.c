@@ -1,11 +1,6 @@
+#include "functions.h"
+
 void CpuSet(const void *src, void *dest, unsigned int count);
-extern void sub_080053D4(unsigned int, unsigned int);
-extern void sub_0800554C(unsigned short);
-extern void sub_08005648(unsigned short);
-extern int sub_08005AE8(int, void *, unsigned short, unsigned short, int, int);
-extern void sub_080187F8(unsigned short, int);
-extern void sub_0801E224(void);
-extern void sub_080204CC(void);
 extern unsigned int gUnknown_030069B8[];
 extern unsigned int gUnknown_0300368C[];
 

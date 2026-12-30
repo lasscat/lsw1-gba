@@ -1,6 +1,6 @@
+#include "functions.h"
+
 void sub_08000F78(int *arg0, int arg1, int arg2, int arg3);
-extern int sub_0802C9D4(int);
-int sub_0802CA5C(unsigned int r0);
 
 struct S0801F6F0 {
     int *a[15];

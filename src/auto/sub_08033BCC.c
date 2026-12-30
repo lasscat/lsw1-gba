@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct Node
 {
     unsigned char unk00[0x0c];
@@ -34,13 +36,11 @@ struct Pos
 };
 
 void sub_08000494(struct Node *node);
-int sub_08001080(struct Node *obj, int flag, struct Pos *out);
 
 void sub_08033BCC(struct Node *node)
 {
     struct Pos pos;
     int m = 13;
-
 
     if (node->child->unkE0 == 0x45 || node->child->unkE0 == 0x47 || node->child->unkE0 == 0x46) {
         sub_08001080(node->child, 1, &pos);

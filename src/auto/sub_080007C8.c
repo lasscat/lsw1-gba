@@ -1,5 +1,6 @@
+#include "functions.h"
+
 void sub_08000BF4(void *arg0, unsigned int arg1);
-void sub_08009F6C(int a, int b, int c);
 void sub_08009F98(int a, int b, int c);
 extern int gUnknown_03006B14;
 

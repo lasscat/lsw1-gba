@@ -1,10 +1,6 @@
+#include "functions.h"
+
 extern void sub_080020FC(void *obj, int val);
-extern int sub_08004B18(int val);
-extern void sub_0802AB84(void *arg0);
-extern void sub_0803ABE0(void *obj);
-extern void sub_0803AF10(void *obj);
-extern int sub_0803AFA4(void *obj);
-extern void sub_0803B148(void *obj, int a, int b);
 
 void sub_0803B1E4(void *arg)
 {

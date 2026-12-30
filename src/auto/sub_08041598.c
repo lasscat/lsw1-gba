@@ -1,4 +1,5 @@
-void sub_080414F4(unsigned int, void *, int);
+#include "functions.h"
+
 void sub_0801BEB8(int);
 
 struct S41598

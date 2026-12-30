@@ -1,4 +1,4 @@
-int sub_08018670(int a, int b);
+#include "functions.h"
 
 void sub_0800C0BC(unsigned char *p)
 {

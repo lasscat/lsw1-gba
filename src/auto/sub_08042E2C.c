@@ -1,3 +1,5 @@
+#include "functions.h"
+
 typedef struct {
     unsigned char _00[0x58];
     unsigned int unk58;
@@ -9,7 +11,6 @@ typedef struct {
 
 extern void *gUnknown_0300731C[];
 extern unsigned char gUnknown_0300739C;
-extern void sub_08042E94(void *);
 
 void sub_08042E2C(S42E2C *p)
 {

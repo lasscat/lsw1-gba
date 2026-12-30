@@ -1,4 +1,4 @@
-extern void sub_0802F130(void *);
+#include "functions.h"
 
 typedef void (*ObjCb)(void *);
 

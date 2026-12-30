@@ -1,5 +1,6 @@
+#include "functions.h"
+
 extern unsigned char gUnknown_0805714C[];
-extern void sub_080388A4(void *arg0, int arg1, int arg2);
 
 struct S394B8
 {

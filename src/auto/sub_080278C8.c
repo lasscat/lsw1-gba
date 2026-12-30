@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct Sub {
     unsigned char unk[0x58];
     unsigned int f58;

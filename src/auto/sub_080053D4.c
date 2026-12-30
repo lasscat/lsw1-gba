@@ -1,5 +1,4 @@
-extern void sub_08005408(int a, int b);
-extern void sub_08005648(unsigned short a);
+#include "functions.h"
 
 void sub_080053D4(unsigned int a, unsigned int b)
 {

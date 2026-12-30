@@ -1,4 +1,4 @@
-void sub_080125F8(void);
+#include "functions.h"
 
 static inline unsigned int adv_hi(unsigned short v)
 {

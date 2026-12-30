@@ -1,9 +1,8 @@
+#include "functions.h"
+
 extern unsigned int gUnknown_03007014;
 
-int sub_08017400(int a, int b);
 void sub_08037548(void *arg0, int arg1, unsigned int arg2, int arg3);
-void sub_08037798(void *obj, int val);
-void sub_08000F50(void *arg0);
 
 typedef struct {
     unsigned char _00[0x58];

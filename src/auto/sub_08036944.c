@@ -1,5 +1,5 @@
-extern void sub_08035F20(void *obj);
-extern void sub_0802AF4C(void *arg0);
+#include "functions.h"
+
 extern void sub_080020FC(void *obj, int val);
 
 struct Obj36944 {

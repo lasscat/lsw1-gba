@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct unk {
     unsigned char pad0[0x58];
     unsigned int unk58;
@@ -7,14 +9,9 @@ struct unk {
     unsigned char unk0e2;
 };
 
-void sub_0802AF4C(void *arg0);
 void sub_080020FC(struct unk *obj, int val);
 void sub_08000F24(void *p);
-void *sub_0800178C(void);
-void sub_08002138(void *a, unsigned int b);
-int sub_08017400(int a, int b);
 void sub_08036AF0(unsigned int a, unsigned int b);
-void sub_0803ABE0(struct unk *p);
 
 void sub_08032A50(struct unk *p)
 {
