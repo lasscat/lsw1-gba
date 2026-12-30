@@ -31,7 +31,7 @@ void sub_080351E0(struct Obj351E0 *p)
     int zero = 0;
     p->fDC = 0x3c;
     p->f44 = 0x96000;
-    v = sub_08017400(0, 0x1f);
+    v = RandomRange(0, 0x1f);
     p->f24 = sub_08012EC8(gUnknown_08047E8C[v].x, 0x1e000);
     p->f28 = sub_08012EC8(gUnknown_08047E8C[v].y, 0x1e000);
     p->f5F = v;

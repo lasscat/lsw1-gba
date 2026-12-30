@@ -1,9 +1,9 @@
 #include "functions.h"
 
-int sub_08012A5C(void);
+int IsInVBlank(void);
 
 void sub_08012AB4(void)
 {
-    while (sub_08012A5C() == 0)
+    while (IsInVBlank() == 0)
         ;
 }

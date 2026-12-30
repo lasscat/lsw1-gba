@@ -15,8 +15,8 @@ void sub_08036048(struct Obj *obj)
     int vals[2];
     int *tbl;
 
-    ang = sub_08017400(0, 0xFF);
-    mag = sub_08017400(0x14, 0x3C);
+    ang = RandomRange(0, 0xFF);
+    mag = RandomRange(0x14, 0x3C);
     tbl = (int *)gUnknown_0804BA04;
     vals[0] = obj->fC + tbl[0xFF & ~(ang + 0x40)] * mag;
     vals[1] = obj->f10 + tbl[0xFF & ~ang] * mag;

@@ -11,7 +11,7 @@ typedef struct {
 
 void sub_08038DC4(Obj38 *obj)
 {
-    if (sub_08017400(0, 100) <= 2)
+    if (RandomRange(0, 100) <= 2)
         sub_08037798(obj, 0);
     sub_08037548(obj, 7, gUnknown_03007014, 1);
     obj->_58 &= 0xFFFBFFFF;

@@ -6,7 +6,7 @@ extern int gUnknown_0300340C;
 int sub_08025280(int a, int b, int c)
 {
     int v = 0;
-    int r = sub_08017400(0, 2);
+    int r = RandomRange(0, 2);
     switch (r) {
     case 0:
         v = a;

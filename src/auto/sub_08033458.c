@@ -42,7 +42,7 @@ void sub_08033458(unsigned char *obj, unsigned int idx, int c, int d)
     }
     obj[0x10F] = idx;
     {
-        int r = sub_08017400(gUnknown_08054F3C[idx].b0c, gUnknown_08054F3C[idx].b0d);
+        int r = RandomRange(gUnknown_08054F3C[idx].b0c, gUnknown_08054F3C[idx].b0d);
         e = &gUnknown_08054F3C[idx];
         obj[0x10E] = r;
     }

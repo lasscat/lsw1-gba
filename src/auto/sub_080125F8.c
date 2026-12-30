@@ -1,9 +1,9 @@
 #include "functions.h"
 
-extern unsigned int gUnknown_0300366C;
+extern unsigned int gIntrFlags;
 
 void sub_080125F8(void)
 {
-    gUnknown_0300366C &= -2;
+    gIntrFlags &= -2;
     VBlankIntrWait();
 }

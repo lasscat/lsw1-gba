@@ -1,6 +1,6 @@
 #include "functions.h"
 
-void sub_08017264(void)
+void ClearOam(void)
 {
     int zero = 0;
     volatile unsigned int *dma = (volatile unsigned int *)0x040000D4;

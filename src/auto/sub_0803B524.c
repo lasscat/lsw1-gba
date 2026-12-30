@@ -26,7 +26,7 @@ void sub_0803B524(void *arg)
     unsigned int state;
     if (obj[0xE2] == 0) {
         sub_0803AF10(obj);
-        *(unsigned short *)(obj + 0xdc) = sub_08017400(20, 100);
+        *(unsigned short *)(obj + 0xdc) = RandomRange(20, 100);
         if (obj[0x5c] == 0xc && obj[0xe0] == 0x5c)
             *(unsigned short *)(obj + 0xf2) |= 0x40;
     }
@@ -66,7 +66,7 @@ void sub_0803B524(void *arg)
                 *(unsigned int *)(obj + 0x58) &= 0xFFFF7FFF;
             }
             if (*(unsigned int *)(obj + 0x58) & 0x40000) {
-                *timer = sub_08017400(20, 100);
+                *timer = RandomRange(20, 100);
                 obj[0xe3] |= 4;
                 sub_08037548(obj, 0, ((obj[0x5f] + 0x10) & 0xff) >> 5, 0);
             }

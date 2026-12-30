@@ -5,7 +5,7 @@ extern int *gUnknown_030034A4;
 void sub_08012570(void *a0)
 {
     if (a0 == 0)
-        gUnknown_030034A4[1] = (int)sub_08012A3C;
+        gUnknown_030034A4[1] = (int)IntrDummy;
     else
         gUnknown_030034A4[1] = (int)a0;
 }

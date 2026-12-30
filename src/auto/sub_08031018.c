@@ -26,9 +26,9 @@ void sub_08031018(Obj *a, Obj *b)
     a->unk5C = 11;
     a->unk8C = sub_08008FC0;
     if (flag == 0)
-        a->unk24 = sub_08017400(0x10000, 0x30000) + 0x46000;
+        a->unk24 = RandomRange(0x10000, 0x30000) + 0x46000;
     else
-        a->unk24 = 0xFFFBA000 - sub_08017400(0x10000, 0x30000);
+        a->unk24 = 0xFFFBA000 - RandomRange(0x10000, 0x30000);
     a->unk28 += 0xFFF86000;
     a->unk30 = 0xE000;
     a->unk68 = b;

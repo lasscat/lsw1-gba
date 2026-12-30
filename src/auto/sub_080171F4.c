@@ -2,7 +2,7 @@
 
 void sub_080171F4(void)
 {
-    sub_08017220();
-    sub_08017264();
+    ClearVram();
+    ClearOam();
     sub_080172A4();
 }

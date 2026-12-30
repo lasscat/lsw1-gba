@@ -29,7 +29,7 @@ void sub_08020F5C(void)
                 sub_08020E14(6);
                 gUnknown_030069D8->f7d = 1;
             } else {
-                sub_08020E14(gUnknown_0804CB10[sub_08017400(0, 2)]);
+                sub_08020E14(gUnknown_0804CB10[RandomRange(0, 2)]);
             }
         }
     }

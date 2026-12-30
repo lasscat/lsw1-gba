@@ -1,4 +1,4 @@
-void *sub_08013828(void *dst, void *src, unsigned int n)
+void *MemCopy(void *dst, void *src, unsigned int n)
 {
     unsigned int i;
     if ((((unsigned int)dst & 3) != 0) || (((unsigned int)src & 3) != 0)) {

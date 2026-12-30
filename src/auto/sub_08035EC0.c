@@ -16,7 +16,7 @@ void sub_08035EC0(struct S35EC0 *arg)
     unsigned int v;
     arg->unkE1 = 0x1f;
     sub_080020FC(arg, 0);
-    arg->unk11C = sub_08017400(0x19, 0x5a);
+    arg->unk11C = RandomRange(0x19, 0x5a);
     v = (unsigned short)sub_08017484(0x64);
     if (v > 0x13)
         return;

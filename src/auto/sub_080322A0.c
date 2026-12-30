@@ -32,7 +32,7 @@ void sub_080322A0(struct unk *obj)
     unsigned int t0, t1, ta, tb;
     if (obj->unkE2 == 0) {
         sub_080020FC(obj, 3);
-        obj->unk11C = sub_08017400(100, 200);
+        obj->unk11C = RandomRange(100, 200);
     }
     state = obj->unkE2;
     if (state == 3) {

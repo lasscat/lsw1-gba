@@ -39,7 +39,7 @@ struct Obj {
 extern struct Entry gUnknown_0805171C[];
 extern unsigned char gUnknown_0300332C[];
 extern int sub_0801BEB8(int);
-extern unsigned short gUnknown_03003430;
+extern unsigned short gKeyState;
 
 extern void sub_08000F78(int *, int, int, int);
 extern void sub_080020FC(void *, int);
@@ -71,7 +71,7 @@ void sub_0803CE44(struct Obj *p)
             return;
         }
         if ((p->fdc % 2) == 0) {
-            if (!(gUnknown_03003430 & 0x200) && !(p->fd4 & 8)) {
+            if (!(gKeyState & 0x200) && !(p->fd4 & 8)) {
                 p->ff0 = 0;
                 sub_080020FC(p, 0);
                 sub_0802B7C8();
@@ -94,7 +94,7 @@ void sub_0803CE44(struct Obj *p)
         p->fdc--;
         break;
     case 2:
-        if (!(gUnknown_03003430 & 0x200) && !(p->fd4 & 8)) {
+        if (!(gKeyState & 0x200) && !(p->fd4 & 8)) {
             p->f60 = (void *)sub_0803D098;
             return;
         }

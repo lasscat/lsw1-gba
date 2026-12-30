@@ -3,7 +3,7 @@
 
 extern unsigned int gUnknown_0300496C;
 
-void sub_08017614(unsigned int arg0)
+void SeedRandom(unsigned int arg0)
 {
     unsigned int r2;
     unsigned int *r3;

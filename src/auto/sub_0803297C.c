@@ -21,7 +21,7 @@ void sub_0803297C(struct unk *p)
     case 0:
         sub_0802AF4C(p);
         sub_080020FC(p, 0x4a);
-        p->unk_dc = sub_08017400(15, 30);
+        p->unk_dc = RandomRange(15, 30);
         p->unk58 &= ~0x40000;
         sub_08000F24(p);
         break;

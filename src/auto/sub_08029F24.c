@@ -6,7 +6,7 @@ extern void sub_0801BEB8(int);
 
 extern unsigned int gUnknown_0300368C[];
 struct Input { unsigned int pad; unsigned short keys; };
-extern struct Input gUnknown_03003430;
+extern struct Input gKeyState;
 extern unsigned char gUnknown_0300332C[];
 extern unsigned char gUnknown_03004980[];
 
@@ -34,8 +34,8 @@ void sub_08029F24(void)
         }
         break;
     case 1:
-        if ((gUnknown_03003430.keys & 1) ||
-            (gUnknown_03003430.keys & 8)) {
+        if ((gKeyState.keys & 1) ||
+            (gKeyState.keys & 8)) {
             sub_0801BEB8(5);
             sub_08005870(0, 0, 0, 0x20, 0x40, 0);
             value = 0xaf;
@@ -46,12 +46,12 @@ void sub_08029F24(void)
         }
         return;
     case 2:
-        if (gUnknown_03003430.keys & 0xc0) {
+        if (gKeyState.keys & 0xc0) {
             if (sub_08011F3C((int *)&p[2], 0, 1, 0, gUnknown_0300332C[0xb9])) {
                 sub_0801BEB8(0);
                 sub_08006AF0(1, 0, 160 - p[2] * 14);
             }
-        } else if (gUnknown_03003430.keys & 1) {
+        } else if (gKeyState.keys & 1) {
             switch (p[2]) {
             case 0:
                 sub_0801BEB8(1);

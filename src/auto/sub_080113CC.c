@@ -1,6 +1,6 @@
 #include "functions.h"
 
-extern unsigned short gUnknown_03003430[];
+extern unsigned short gKeyState[];
 
 typedef struct Obj {
     unsigned char pad0[12];
@@ -22,7 +22,7 @@ void sub_080113CC(struct Obj *p)
     unsigned int a0;
     unsigned int a1;
     unsigned int hi;
-    if ((gUnknown_03003430[0] & 0xF0) != 0)
+    if ((gKeyState[0] & 0xF0) != 0)
         return;
     if (p->fE0 == 0x33)
         q = sub_0802AD08(p, 0x6E, 0xF0 << 14);

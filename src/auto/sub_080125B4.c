@@ -13,7 +13,7 @@ extern struct S125B4 *gUnknown_030034A4;
 void sub_080125B4(Func f)
 {
     if (f == 0)
-        gUnknown_030034A4->fn = sub_08012A3C;
+        gUnknown_030034A4->fn = IntrDummy;
     else
         gUnknown_030034A4->fn = f;
 }

@@ -19,7 +19,7 @@ void sub_08032A50(struct unk *p)
     case 0:
         sub_0802AF4C(p);
         sub_080020FC(p, 0x4a);
-        p->unk_dc = sub_08017400(10, 20);
+        p->unk_dc = RandomRange(10, 20);
         p->unk58 &= 0xFFFBFFFF;
         sub_08000F24(p);
         break;
@@ -27,7 +27,7 @@ void sub_08032A50(struct unk *p)
         if (--p->unk_dc == 0) {
             sub_08002138(sub_0800178C(), 0x16);
             sub_080020FC(p, 0x4b);
-            p->unk_dc = sub_08017400(0x32, 0x32);
+            p->unk_dc = RandomRange(0x32, 0x32);
         }
         break;
     case 0x4b:

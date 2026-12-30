@@ -11,7 +11,7 @@ typedef struct {
 
 extern S0300368C gUnknown_0300368C;
 extern unsigned char gUnknown_08E328C8[];
-extern struct { int a; unsigned short keys; } gUnknown_03003430;
+extern struct { int a; unsigned short keys; } gKeyState;
 
 extern void sub_080068B4(int a, int b, int c, short d);
 extern void sub_0801BEB8(int);
@@ -55,7 +55,7 @@ void sub_0803FD80(void)
         break;
     case 2:
         sub_0802D00C();
-        if ((gUnknown_03003430.keys & 1) || (gUnknown_03003430.keys & 8)) {
+        if ((gKeyState.keys & 1) || (gKeyState.keys & 8)) {
             sub_0801BEB8(1);
             p->timer = 20;
             p->state = 4;

@@ -18,7 +18,7 @@ void sub_080360D8(struct Obj *obj)
 {
     int a;
     int b;
-    obj->f5F = sub_08017400(0, 0xFF);
+    obj->f5F = RandomRange(0, 0xFF);
     if ((obj->fF2 & 7) == 3) {
         a = 10;
         b = 50;
@@ -26,7 +26,7 @@ void sub_080360D8(struct Obj *obj)
         b = 1000;
         a = 100;
     }
-    obj->f11C = sub_08017400(a, b);
+    obj->f11C = RandomRange(a, b);
     obj->fE1 = 0x2E;
     sub_080020FC(obj, 0);
 }

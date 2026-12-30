@@ -16,7 +16,7 @@ void sub_080370C8(struct unk *obj)
     unsigned char *p;
     obj->field_E1 = 45;
     sub_080020FC(obj, 0);
-    v = sub_08017400(10, 30);
+    v = RandomRange(10, 30);
     obj->field_11C = v;
     p = gUnknown_03006B1C;
     p += 0x46C;

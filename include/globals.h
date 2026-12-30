@@ -19,7 +19,7 @@ extern unsigned char gUnknown_03002F3C[];
 extern int gUnknown_03003198;
 extern unsigned char gUnknown_030031C8;
 extern unsigned char gUnknown_030033EC[];
-extern unsigned int gUnknown_030034A8[];
+extern unsigned int gIntrTable[];
 extern unsigned char gUnknown_03003764;
 extern char gUnknown_03004934[];
 extern unsigned int gUnknown_03004964;

@@ -2,7 +2,7 @@
 
 extern unsigned int gUnknown_0300368C[];
 extern unsigned int gUnknown_03002C50[];
-extern unsigned short gUnknown_03003430[];
+extern unsigned short gKeyState[];
 
 void sub_080218C0(void)
 {
@@ -14,6 +14,6 @@ void sub_080218C0(void)
             sub_0801BE48();
         }
     }
-    if (sub_080316D4(0) != 0 || (gUnknown_03003430[0] & 0x30f) != 0)
+    if (sub_080316D4(0) != 0 || (gKeyState[0] & 0x30f) != 0)
         sub_08021980();
 }
