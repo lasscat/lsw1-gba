@@ -10,13 +10,15 @@ struct Row {
     unsigned char unk7;
 };
 
+extern const unsigned char gUnknown_080716E0[];
+
 void sub_0804256C(void)
 {
     struct Row *t;
     unsigned char *d;
     gUnknown_0300332C[0xBF] = 0;
     d = &gUnknown_03002BE0[0];
-    t = (struct Row *)0x080716E0;
+    t = (struct Row *)gUnknown_080716E0;
     *d = t[gUnknown_03006B1C[0x293]].unk6;
     gUnknown_0300332C[0xB7] = t[gUnknown_03006B1C[0x293]].unk7;
     gUnknown_03006B1C[0x299] = t[gUnknown_03006B1C[0x293]].unk7;

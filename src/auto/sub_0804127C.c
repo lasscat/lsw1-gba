@@ -24,6 +24,8 @@ struct Sub4127C {
     unsigned char unk54;
 };
 
+extern const unsigned char gUnknown_08070304[];
+
 void sub_0804127C(struct Sub4127C *arg0)
 {
     unsigned int i;
@@ -32,7 +34,7 @@ void sub_0804127C(struct Sub4127C *arg0)
     arg0->unk0 = 4;
     i = 0;
     while (i < arg0->unk54) {
-        sub_0803F544(arg0->unk4[i].unk0, 0x08070304, 2);
+        sub_0803F544(arg0->unk4[i].unk0, (unsigned int)gUnknown_08070304, 2);
         arg0->unk4[i].unk0->unk4 |= 0x02000010;
         i++;
     }

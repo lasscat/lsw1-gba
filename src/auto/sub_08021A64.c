@@ -10,6 +10,9 @@ extern void sub_08031644(int, int);
 
 extern int gUnknown_0300368C[];
 
+extern const unsigned int gUnknown_08048168;
+extern const unsigned char gUnknown_08E19C84[];
+
 void sub_08021A64(void)
 {
     int *p;
@@ -17,14 +20,14 @@ void sub_08021A64(void)
     sub_0801E458(0);
     sub_0800554C(0);
     sub_08005648(0x80 << 5);
-    sub_080053D4(0, *(unsigned int *)0x08048168);
+    sub_080053D4(0, gUnknown_08048168);
     sub_080054C4(0);
     sub_080054F4(1);
     sub_080054F4(2);
     sub_080054F4(3);
     p = gUnknown_0300368C;
     if (p[0] == 1) {
-        sub_08005AE8(0, (void *)0x08E19C84, 0, 0, 0, 0);
+        sub_08005AE8(0, (void *)gUnknown_08E19C84, 0, 0, 0, 0);
     }
     sub_080187F8(0x3f, 2);
     p[5] = 1;

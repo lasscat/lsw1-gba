@@ -14,6 +14,9 @@ extern struct Input gUnknown_03003430;
 extern unsigned char gUnknown_0300332C[];
 extern unsigned char gUnknown_03004980[];
 
+extern const unsigned char gUnknown_08E2EC2C[];
+extern const unsigned char gUnknown_08E31D10[];
+
 void sub_08029F24(void)
 {
     unsigned int *p = gUnknown_0300368C;
@@ -21,8 +24,8 @@ void sub_08029F24(void)
     switch (p[4]) {
     case 0:
         if (p[5] == 20) {
-            sub_08005B3C(2, (void *)0x08E2EC2C, 1, 0, 0, 0);
-            sub_08005AE8(1, (void *)0x08E31D10, 0xa3, 0, 0, 0);
+            sub_08005B3C(2, (void *)gUnknown_08E2EC2C, 1, 0, 0, 0);
+            sub_08005AE8(1, (void *)gUnknown_08E31D10, 0xa3, 0, 0, 0);
             sub_080068B4(0, 0, 0xa00000, p[5]);
             sub_080068B4(1, 0, 0xa00000, p[5]);
             sub_080068B4(2, 0, 0, p[5]);

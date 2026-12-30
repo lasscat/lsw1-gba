@@ -27,6 +27,9 @@ extern struct UnkStruct_0802D3AC *sub_0802D3AC(unsigned int arg0, unsigned int a
 extern void sub_0803F544(struct UnkStruct_0803F544 *arg0, unsigned int arg1, unsigned int arg2);
 extern void sub_080417AC(void *arg0);
 
+extern const unsigned char gUnknown_08070320[];
+extern const unsigned char gUnknown_08070328[];
+
 void sub_08041674(struct Sub08041674 *arg0)
 {
     unsigned int v3 = 0x13;
@@ -35,9 +38,9 @@ void sub_08041674(struct Sub08041674 *arg0)
     struct UnkStruct_0802D3AC *p;
 
     do {
-        p = sub_0802D3AC(0x08070328, 2, v2, 0, v3);
+        p = sub_0802D3AC((unsigned int)gUnknown_08070328, 2, v2, 0, v3);
         arg0->unk4[i] = p;
-        sub_0803F544((struct UnkStruct_0803F544 *)p, 0x08070320, 2);
+        sub_0803F544((struct UnkStruct_0803F544 *)p, (unsigned int)gUnknown_08070320, 2);
         v2 += 2;
         v3 += 4;
         i++;

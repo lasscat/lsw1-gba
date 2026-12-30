@@ -22,6 +22,10 @@ extern unsigned int gUnknown_03006AFC[];
 extern unsigned int gUnknown_0300368C[];
 extern unsigned char gUnknown_03006B1C[];
 
+extern const unsigned int gUnknown_0804E9A4;
+extern const unsigned int gUnknown_0804E9A8;
+extern const unsigned char gUnknown_0892B018[];
+
 void sub_08025C54(void)
 {
     unsigned int *p6afc;
@@ -38,13 +42,13 @@ void sub_08025C54(void)
         sub_08005648(0x1000);
     }
 
-    sub_080053D4(1, *(unsigned int *)0x0804E9A4);
-    r4 = *(unsigned int *)0x0804E9A8;
+    sub_080053D4(1, gUnknown_0804E9A4);
+    r4 = gUnknown_0804E9A8;
     sub_080053D4(0, r4);
     sub_08006AF0(0, 0, 0);
     sub_08006AF0(1, 0, 0);
     sub_0800569C(0, 0);
-    sub_08005DCC((void *)0x0892B018, 0, 0x10);
+    sub_08005DCC((void *)gUnknown_0892B018, 0, 0x10);
     sub_0800E9B4(r4);
     sub_080262D4();
     gUnknown_0300368C[4] = 0;
