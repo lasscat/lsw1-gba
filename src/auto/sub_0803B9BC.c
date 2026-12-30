@@ -1,4 +1,5 @@
 #include "functions.h"
+#include "globals.h"
 
 extern void sub_08000F24(void *p);
 extern void sub_08000FA4(void *arg0, int arg1, int arg2, int arg3);
@@ -12,7 +13,6 @@ struct Entry3B9BC {
 };
 
 extern struct Entry3B9BC gUnknown_0804FB00[];
-extern unsigned char gUnknown_03002BEC;
 
 struct Obj3B9BC {
     int unk0;

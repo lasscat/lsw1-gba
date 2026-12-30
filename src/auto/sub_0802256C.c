@@ -1,7 +1,7 @@
 #include "functions.h"
+#include "globals.h"
 
 int *sub_0802D408(int a, int b, int c, int d);
-extern int gUnknown_0804CB7C[];
 struct U080226AC { int *v[5]; };
 extern struct U080226AC *gUnknown_030069F4;
 

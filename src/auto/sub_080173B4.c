@@ -1,6 +1,6 @@
 #include "functions.h"
+#include "globals.h"
 
-extern unsigned int gUnknown_03004964;
 extern unsigned int gUnknown_03004968;
 extern unsigned int gUnknown_0300496C;
 extern unsigned int gUnknown_0300497C;

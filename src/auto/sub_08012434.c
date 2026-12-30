@@ -1,7 +1,8 @@
+#include "globals.h"
+
 void CpuSet(const void *src, void *dest, unsigned int count);
 
 extern unsigned int gUnknown_030034DC[];
-extern unsigned int gUnknown_030034A8[];
 extern unsigned int gUnknown_03007FFC;
 
 extern const unsigned char gUnknown_0804B9D0[];

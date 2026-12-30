@@ -1,4 +1,5 @@
 #include "functions.h"
+#include "globals.h"
 
 struct P {
     int x;
@@ -33,7 +34,6 @@ struct Obj {
     unsigned char unkFB;
 };
 
-extern int gUnknown_03002F2C;
 extern unsigned char gUnknown_03006B1C[];
 
 extern void sub_080020FC(struct Obj *obj, int val);

@@ -1,6 +1,5 @@
 #include "functions.h"
-
-extern unsigned char gUnknown_03002C54[];
+#include "globals.h"
 
 struct Unk {
     int a, b, c;

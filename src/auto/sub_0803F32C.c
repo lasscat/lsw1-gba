@@ -1,8 +1,8 @@
 #include "functions.h"
+#include "globals.h"
 
 struct S { int unk0; int unk4; int unk8; int unkC; };
 extern struct S gUnknown_0300701C[];
-extern int gUnknown_030072EC;
 void sub_0803F32C(void)
 {
     int i = gUnknown_030072EC;

@@ -1,6 +1,5 @@
 #include "functions.h"
-
-extern unsigned char gUnknown_03002EC4[];
+#include "globals.h"
 
 unsigned int sub_0800A200(unsigned int a, unsigned int b, unsigned int c, unsigned int d)
 {

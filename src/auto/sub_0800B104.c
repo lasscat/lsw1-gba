@@ -1,6 +1,6 @@
 #include "functions.h"
+#include "globals.h"
 
-extern unsigned char gUnknown_03002BDC;
 extern unsigned int gUnknown_03006B14;
 
 struct Sub0800B104 {

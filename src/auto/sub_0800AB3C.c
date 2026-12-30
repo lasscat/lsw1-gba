@@ -1,7 +1,5 @@
 #include "functions.h"
-
-extern int gUnknown_03002F34;
-extern int gUnknown_03003198;
+#include "globals.h"
 
 struct S0800AB3C {
     unsigned short a;

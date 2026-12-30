@@ -1,6 +1,6 @@
 #include "functions.h"
+#include "globals.h"
 
-extern unsigned char gUnknown_03002EC4[];
 extern unsigned int gUnknown_03002F24;
 
 void sub_0800A160(unsigned char r0)

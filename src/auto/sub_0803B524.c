@@ -1,11 +1,11 @@
 #include "functions.h"
+#include "globals.h"
 
 extern void sub_08000F24(void *);
 extern void sub_080020FC(void *, int);
 extern void sub_08036AF0(void *, unsigned int);
 extern void sub_08037548(void *, int, unsigned int, int);
 extern void sub_0803B074(void *, int, int);
-extern unsigned char gUnknown_03002BEC;
 
 struct RowA {
     unsigned char pad[0x26];

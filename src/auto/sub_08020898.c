@@ -1,4 +1,5 @@
 #include "functions.h"
+#include "globals.h"
 
 /* Draws the first two lines of a text block and leaves the rest of the block
  * to sub_08020814.
@@ -24,7 +25,6 @@
  */
 extern void *sub_0801D0AC(const char *index);
 extern int sub_0800EDD8(int start_x, int place_x, int line_y, int place_y, const char *text, int mode);
-extern int gUnknown_030069C0[];
 
 enum {
     CELL_PAGE = 1,

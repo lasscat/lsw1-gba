@@ -1,4 +1,5 @@
 #include "functions.h"
+#include "globals.h"
 
 struct S08009FE8 {
     short f0;
@@ -6,7 +7,6 @@ struct S08009FE8 {
     int f4;
 };
 
-extern int gUnknown_03002F34;
 extern struct S08009FE8 gUnknown_03003090[];
 
 void sub_08009FE8(int a0, int a1, int a2, int a3)

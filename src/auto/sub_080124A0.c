@@ -1,6 +1,5 @@
 #include "functions.h"
-
-extern unsigned int gUnknown_030034A8[];
+#include "globals.h"
 
 void sub_080124A0(int arg0, int arg1)
 {

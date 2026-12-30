@@ -1,10 +1,10 @@
 #include "functions.h"
+#include "globals.h"
 
 void *sub_08000234(void);
 extern void sub_080020FC(void *obj, int val);
 extern void sub_08000DA4(void *arg0, int arg1, int arg2);
 extern void sub_0803D86C(void);
-extern unsigned char gUnknown_01000008[];
 
 struct Entry
 {

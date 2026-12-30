@@ -1,4 +1,5 @@
 #include "functions.h"
+#include "globals.h"
 
 extern void sub_08009F98(int a, int b, int c);
 
@@ -10,7 +11,6 @@ extern const unsigned int gUnknown_0804F4F4;
 extern const unsigned int gUnknown_0804F4F8;
 extern const unsigned int gUnknown_0804F4FC;
 extern const unsigned char gUnknown_0892B01C[];
-extern const unsigned char gUnknown_08E2EC2C[];
 
 void sub_08029E14(void)
 {

@@ -1,6 +1,5 @@
 #include "functions.h"
-
-extern unsigned char gUnknown_030033EC[];
+#include "globals.h"
 
 void sub_08042230(unsigned char *a)
 {

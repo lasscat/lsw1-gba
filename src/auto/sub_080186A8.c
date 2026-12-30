@@ -1,7 +1,5 @@
 #include "functions.h"
-
-extern unsigned short gUnknown_030049D8[];
-extern unsigned short gUnknown_030049E0[];
+#include "globals.h"
 
 void sub_080186A8(unsigned short a, unsigned short b)
 {

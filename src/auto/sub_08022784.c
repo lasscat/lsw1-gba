@@ -1,6 +1,5 @@
 #include "functions.h"
-
-extern int gUnknown_0804CB7C[];
+#include "globals.h"
 
 struct Obj {
     int unk_00;

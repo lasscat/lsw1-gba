@@ -1,7 +1,7 @@
 #include "functions.h"
+#include "globals.h"
 
 extern unsigned int *gUnknown_03004E5C;
-extern unsigned int gUnknown_03004E34[];
 extern unsigned char gUnknown_03004E10;
 
 void sub_0801AAF8(unsigned int *arg0)

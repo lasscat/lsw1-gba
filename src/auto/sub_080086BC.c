@@ -1,6 +1,6 @@
 #include "functions.h"
+#include "globals.h"
 
-extern unsigned char gUnknown_03002E70;
 extern struct {
     unsigned char unk0;
     unsigned char unk1[15];

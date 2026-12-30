@@ -1,6 +1,5 @@
 #include "functions.h"
-
-extern int gUnknown_03002F34;
+#include "globals.h"
 
 void sub_0800A040(void)
 {

@@ -1,4 +1,5 @@
 #include "functions.h"
+#include "globals.h"
 
 struct Node
 {
@@ -9,7 +10,6 @@ struct Node
 };
 
 extern struct Node *gUnknown_030024F8[];
-extern unsigned int gUnknown_03002730;
 
 int sub_08002778(void)
 {

@@ -1,6 +1,5 @@
 #include "functions.h"
-
-extern unsigned short gUnknown_030049CC;
+#include "globals.h"
 
 void sub_08018220(void)
 {

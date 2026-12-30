@@ -1,9 +1,6 @@
 #include "functions.h"
+#include "globals.h"
 
-extern unsigned char gUnknown_03002EC4[];
-extern unsigned char gUnknown_03002F3C[];
-extern unsigned int gUnknown_03002F28;
-extern unsigned int gUnknown_03002F38;
 void *memcpy(void *, const void *, unsigned int);
 
 void sub_0800A32C(void)

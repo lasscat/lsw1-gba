@@ -1,9 +1,7 @@
 #include "functions.h"
+#include "globals.h"
 
 extern unsigned int gUnknown_03003190[];
-
-extern const unsigned char gUnknown_080481E4[];
-extern const unsigned char gUnknown_08048204[];
 
 void sub_0800A868(void)
 {

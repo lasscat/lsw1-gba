@@ -1,7 +1,5 @@
 #include "functions.h"
-
-extern int gUnknown_030069DC;
-extern unsigned char gUnknown_030069E8;
+#include "globals.h"
 
 void sub_08020D94(void)
 {

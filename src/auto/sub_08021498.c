@@ -1,4 +1,5 @@
 #include "functions.h"
+#include "globals.h"
 
 typedef struct {
     unsigned char pad00[0x0c];
@@ -14,7 +15,6 @@ typedef struct {
 
 extern Struct_0300368C gUnknown_0300368C;
 extern Struct_030069D8 *gUnknown_030069D8;
-extern unsigned char gUnknown_030069E4;
 
 void sub_08021498(void)
 {

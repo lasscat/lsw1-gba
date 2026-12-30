@@ -1,6 +1,5 @@
 #include "functions.h"
-
-extern int gUnknown_03003198;
+#include "globals.h"
 
 void sub_08009F6C(int a, int b, int c)
 {
