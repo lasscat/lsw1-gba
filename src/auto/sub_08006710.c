@@ -1,4 +1,5 @@
-extern unsigned char gUnknown_03002C54[];
+#include "functions.h"
+#include "globals.h"
 
 void sub_08006710(int a, int b, int c, int d, int e, int f, int g)
 {

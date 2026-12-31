@@ -1,10 +1,10 @@
+#include "functions.h"
+
 extern unsigned char gUnknown_080714A6[];
 extern unsigned char gUnknown_08070A4C[];
 extern unsigned int gUnknown_0807126C[];
 extern unsigned int gUnknown_0300340C;
 extern void sub_080157AC(void *arg0);
-extern void sub_08015810(void *arg0);
-extern void sub_08015A70(void *arg0, unsigned int arg1, unsigned int arg2);
 extern void sub_08000BF4(void *arg0, unsigned int arg1);
 
 struct Obj {

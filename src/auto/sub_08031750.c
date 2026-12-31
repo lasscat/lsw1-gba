@@ -1,4 +1,5 @@
-extern unsigned int gUnknown_03006FD4;
+#include "functions.h"
+#include "globals.h"
 
 typedef struct {
     unsigned char pad00[8];

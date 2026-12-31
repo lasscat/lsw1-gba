@@ -1,9 +1,10 @@
+#include "functions.h"
+
 typedef unsigned char u8;
 typedef unsigned short u16;
 typedef unsigned int u32;
 struct E { u32 a; u32 b; };
 extern struct E gUnknown_030048A0[];
-extern void sub_08015874(int);
 static inline u16 ident16(u16 x) { return x; }
 void sub_080157AC(void *arg0)
 {

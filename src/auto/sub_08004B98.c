@@ -1,5 +1,6 @@
+#include "functions.h"
+
 extern unsigned int gUnknown_03002BFC;
-extern void sub_08004458(int a, int b);
 
 void sub_08004B98(unsigned char a, unsigned char b)
 {

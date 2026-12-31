@@ -1,7 +1,8 @@
-extern unsigned int gUnknown_03004E34[];
+#include "functions.h"
+#include "globals.h"
+
 extern unsigned int gUnknown_03004E74[];
 extern unsigned char gUnknown_03004E24[];
-extern int sub_03000BA4_veneer(int, int);
 
 void sub_0801BBF4(int arg0, int arg1, int arg2, int arg3, int arg4, int arg5)
 {

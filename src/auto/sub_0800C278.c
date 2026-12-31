@@ -1,6 +1,6 @@
-extern unsigned char gUnknown_03006B1C[];
+#include "functions.h"
 
-extern int sub_08017400(int, int);
+extern unsigned char gUnknown_03006B1C[];
 
 struct Sub0800C278 {
     char _0[4];
@@ -11,7 +11,7 @@ struct Sub0800C278 {
 
 void sub_0800C278(struct Sub0800C278 *p)
 {
-    int r = sub_08017400(p->s4, p->s6);
+    int r = RandomRange(p->s4, p->s6);
     unsigned char *q = gUnknown_03006B1C;
     q += 0x2AA;
     q[p->b8] = r;

@@ -1,3 +1,5 @@
+#include "functions.h"
+
 void sub_080068B4(int r0, int r1, int r2, short r3);
 
 void sub_080227E8(void)

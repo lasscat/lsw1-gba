@@ -1,3 +1,5 @@
+#include "functions.h"
+
 typedef struct {
     unsigned short unk0;
     unsigned short unk2;

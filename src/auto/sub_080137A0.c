@@ -1,3 +1,5 @@
+#include "functions.h"
+
 void *sub_080137A0(void *dest, unsigned int value, unsigned int count)
 {
     unsigned char *dst = dest;

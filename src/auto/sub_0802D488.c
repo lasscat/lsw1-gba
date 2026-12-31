@@ -1,3 +1,5 @@
+#include "functions.h"
+
 void sub_0802D488(void *arg0)
 {
     if (arg0 != 0) {

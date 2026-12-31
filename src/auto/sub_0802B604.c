@@ -1,4 +1,5 @@
-void sub_08000D00(void *arg0, int arg1);
+#include "functions.h"
+
 struct S0805171C { unsigned char f[0x15]; unsigned char v; unsigned char rest[0x30 - 0x16]; };
 extern struct S0805171C gUnknown_0805171C[];
 void sub_0802B604(unsigned char *p)

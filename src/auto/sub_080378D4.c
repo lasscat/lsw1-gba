@@ -1,3 +1,5 @@
+#include "functions.h"
+
 extern void (*gUnknown_08056FE8[])(unsigned char *);
 
 void sub_080378D4(unsigned char *p)

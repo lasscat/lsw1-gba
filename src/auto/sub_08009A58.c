@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct Obj {
     int unk0;
     int unk4;
@@ -17,10 +19,6 @@ struct Obj {
 };
 
 extern int sub_08008948(void *arg0, void *arg1);
-extern unsigned int sub_080097F0(void *arg0, void *arg1);
-extern void sub_08009A28(void *arg0, unsigned int arg1);
-extern void *sub_08001734(void);
-extern int sub_0802ADF0(void *arg);
 extern void sub_080020FC(void *obj, int val);
 extern void sub_08036AF0(void *obj, unsigned int val);
 

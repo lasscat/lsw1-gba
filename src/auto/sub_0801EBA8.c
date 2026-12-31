@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct Sub0801EBA8Inner {
     unsigned short unk0;
     unsigned short unk2;

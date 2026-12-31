@@ -1,3 +1,5 @@
+#include "functions.h"
+
 void sub_08034EB8(void *arg0)
 {
     unsigned char *r1 = arg0;

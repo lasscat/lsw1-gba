@@ -1,3 +1,4 @@
+#include "functions.h"
 
 int sub_080020A8(void *arg)
 {

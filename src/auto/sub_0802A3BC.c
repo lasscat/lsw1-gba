@@ -1,3 +1,5 @@
+#include "functions.h"
+
 unsigned short sub_0802A3BC(void *arg0)
 {
     void *r0 = *(void **)((unsigned char *)arg0 + 4);

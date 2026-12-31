@@ -1,4 +1,4 @@
-void sub_08013DEC(unsigned int arg0, unsigned int arg1, unsigned int arg2);
+#include "functions.h"
 
 extern unsigned char gUnknown_030033E3[];
 extern unsigned int gUnknown_030036A4[];

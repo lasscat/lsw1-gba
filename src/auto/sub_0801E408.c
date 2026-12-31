@@ -1,4 +1,5 @@
-extern unsigned int gUnknown_03006820;
+#include "functions.h"
+#include "globals.h"
 
 void sub_0801E408(void)
 {

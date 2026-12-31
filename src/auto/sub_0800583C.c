@@ -1,4 +1,5 @@
-extern void sub_08005870(int, int, int, int, int, int);
+#include "functions.h"
+
 typedef void *__gnuc_va_list;
 void sub_0800583C(int a, int b, int c, int d, int e, ...)
 {

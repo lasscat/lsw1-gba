@@ -1,4 +1,4 @@
-int sub_0801E530(int, int, int);
+#include "functions.h"
 
 void sub_0800070C(void *arg0, int arg1)
 {

@@ -1,5 +1,5 @@
-extern int gUnknown_03002F34;
-extern int gUnknown_03003198;
+#include "functions.h"
+#include "globals.h"
 
 struct S0800AB3C {
     unsigned short a;
@@ -8,8 +8,6 @@ struct S0800AB3C {
 };
 
 extern struct S0800AB3C gUnknown_03003090[];
-
-void sub_0800A584(int a, int b, int c, int *d);
 
 void sub_0800AB3C(void)
 {

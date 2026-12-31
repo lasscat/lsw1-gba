@@ -1,3 +1,5 @@
+#include "functions.h"
+
 typedef struct {
     unsigned int unused0[2];
     unsigned int value;
@@ -10,10 +12,8 @@ typedef struct {
 } Flags;
 extern State gUnknown_0300368C;
 extern unsigned char gUnknown_030069BC[];
-extern Flags gUnknown_03003430;
+extern Flags gKeyState;
 extern int sub_08012008(void *, int, int, int, int);
-extern void sub_080204CC(void);
-extern void sub_08013DEC(unsigned int, unsigned int, unsigned int);
 
 void sub_0802041C(void)
 {
@@ -21,8 +21,8 @@ void sub_0802041C(void)
         return;
     if (sub_08012008(gUnknown_030069BC, 0, 0x1C, 1, 0) != 0)
         sub_080204CC();
-    if (gUnknown_03003430.flags & 1)
+    if (gKeyState.flags & 1)
         sub_08013DEC(7, 0, gUnknown_0300368C.value);
-    else if (gUnknown_03003430.flags & 2)
+    else if (gKeyState.flags & 2)
         sub_08013DEC(7, 0, gUnknown_0300368C.value);
 }

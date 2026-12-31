@@ -1,3 +1,5 @@
+#include "functions.h"
+
 void sub_08014138(char *r3, int *r1)
 {
     int r2;

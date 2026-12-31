@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct Node
 {
     struct Node *next;
@@ -16,7 +18,6 @@ struct Queue
 extern struct Queue gUnknown_030024EC;
 extern struct Queue gUnknown_030024E0;
 
-void sub_08001858(struct Node *node);
 void sub_08002174(struct Node *node, unsigned int bits);
 
 void sub_080004F8(void)

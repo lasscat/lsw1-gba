@@ -1,3 +1,5 @@
+#include "functions.h"
+
 void sub_080120DC(int *arg0)
 {
     int r1 = 0;

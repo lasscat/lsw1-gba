@@ -1,3 +1,5 @@
+#include "functions.h"
+
 typedef struct Obj {
     struct Obj *next;
     unsigned char pad0[8];
@@ -15,7 +17,6 @@ typedef struct Obj {
 } Obj;
 
 extern Obj *gUnknown_030024EC;
-int sub_080015E0(unsigned int a, unsigned int b, unsigned int c, unsigned int d, int e);
 extern unsigned int sub_08013254(unsigned int, unsigned int, unsigned int, unsigned int);
 static inline int iabs(int x)
 {

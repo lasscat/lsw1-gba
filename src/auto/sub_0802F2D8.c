@@ -1,3 +1,5 @@
+#include "functions.h"
+
 extern int sub_0802F278(int x, void *p);
 
 void sub_0802F2D8(void *a)

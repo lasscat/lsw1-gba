@@ -1,7 +1,8 @@
+#include "functions.h"
+
 extern unsigned char gUnknown_03004980[];
 extern unsigned char gUnknown_0804BF40[];
 extern int sub_0801811C(int index, int count, void *ptr);
-extern unsigned short sub_08018028(const unsigned short *arr, int count);
 
 int sub_080180B4(void)
 {

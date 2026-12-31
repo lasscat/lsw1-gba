@@ -1,3 +1,5 @@
+#include "functions.h"
+
 void sub_080058B4(unsigned short *a, int b, int c, int d, int e, unsigned short f)
 {
     int i;

@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct Obj {
     unsigned char pad00[0x64];
     int field64;
@@ -7,7 +9,6 @@ struct Obj {
 };
 
 extern void sub_080020FC(void *obj, int val);
-extern void sub_08035F20(void *obj);
 extern void sub_080393C4(int obj, unsigned char val);
 
 void sub_08035F88(struct Obj *obj)

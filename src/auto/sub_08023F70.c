@@ -1,3 +1,5 @@
+#include "functions.h"
+
 extern unsigned int gUnknown_0300368C[];
 extern unsigned int gUnknown_03002F24[];
 
@@ -9,9 +11,6 @@ struct S08023F70 {
 };
 
 extern struct S08023F70 gUnknown_03006A00;
-
-void sub_0800F8CC(void);
-extern void *sub_080135D0(int);
 
 void sub_08023F70(void)
 {

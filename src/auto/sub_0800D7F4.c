@@ -1,14 +1,6 @@
-extern unsigned int sub_08004A5C(unsigned char, unsigned char);
-extern void sub_0800FD8C(int arg0, int arg1);
-extern void sub_08010468(void *p);
-extern int sub_080111E4(int a);
-extern void sub_080116BC(void);
-extern void sub_080144F4(void *arg0);
+#include "functions.h"
+
 extern void sub_080157AC(void *arg0);
-extern void sub_08015810(void *arg0);
-extern void sub_080378D4(unsigned char *p);
-extern void sub_08037AB0(void *arg0, int arg1, int arg2);
-extern void sub_0803BD08(void *p);
 
 struct State {
     unsigned char _00[0xBF];

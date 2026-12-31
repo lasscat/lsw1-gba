@@ -1,16 +1,16 @@
-extern unsigned char gUnknown_030033EC[];
+#include "functions.h"
+#include "globals.h"
+
 extern unsigned int gUnknown_03006A00[];
 extern unsigned char gUnknown_03006B1C[];
-void *sub_08013828(void *dst, void *src, unsigned int n);
+void *MemCopy(void *dst, void *src, unsigned int n);
 typedef unsigned int u32;
-void sub_08013DEC(u32 arg0, u32 arg1, u32 arg2);
-void sub_0802C140(void);
 void sub_0802E610(int);
 
 void sub_08021980(void)
 {
     unsigned char b;
-    sub_08013828(gUnknown_030033EC, gUnknown_030033EC + 8, 4);
+    MemCopy(gUnknown_030033EC, gUnknown_030033EC + 8, 4);
     gUnknown_030033EC[-5] = 0;
     gUnknown_030033EC[-1] = 0;
     sub_0802C140();

@@ -1,3 +1,5 @@
+#include "functions.h"
+
 extern int sub_0802F278(int arg);
 
 void sub_0802F31C(unsigned char *p)

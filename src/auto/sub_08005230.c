@@ -1,5 +1,6 @@
+#include "functions.h"
+
 void *memcpy(void *, const void *, unsigned int);
-unsigned short sub_08005290(unsigned short x);
 
 unsigned char *sub_08005230(unsigned char *a, unsigned char *b, unsigned char c)
 {

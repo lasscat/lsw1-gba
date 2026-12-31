@@ -1,3 +1,5 @@
+#include "functions.h"
+
 typedef struct SpriteLike SpriteLike;
 struct SpriteLike {
     int unk0[3];
@@ -21,7 +23,6 @@ extern int gUnknown_0300368C[];
 extern RootLike *gUnknown_03006AF0;
 void sub_080068B4(int, int, int, short);
 void sub_08000F78(int *, int, int, int);
-void sub_0802D06C(void);
 
 void sub_08027918(void)
 {

@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct S03004980 {
     char pad_00[0xd];
     unsigned char lo : 2;
@@ -9,11 +11,6 @@ struct S03004980 {
 extern struct S03004980 gUnknown_03004980;
 
 int sub_08017C38(int);
-int sub_08017EE8(int);
-int sub_08017F30(int);
-int sub_08017F70(int);
-void sub_0801BD2C(void);
-void sub_0801BD50(void);
 
 int sub_08017BC4(int a)
 {

@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct S {
     void *unk0;
     void *unk4;

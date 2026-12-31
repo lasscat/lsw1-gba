@@ -1,3 +1,5 @@
+#include "functions.h"
+
 extern void *sub_0801D0AC(const char *a);
 
 typedef struct {

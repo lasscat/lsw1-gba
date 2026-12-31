@@ -1,8 +1,10 @@
-extern unsigned short gUnknown_03003430[];
+#include "functions.h"
+
+extern unsigned short gKeyState[];
 
 void sub_08011D10(void)
 {
-    unsigned short *p = gUnknown_03003430;
+    unsigned short *p = gKeyState;
     unsigned short *q;
     int i;
     unsigned short v;

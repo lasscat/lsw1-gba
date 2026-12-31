@@ -1,3 +1,5 @@
+#include "functions.h"
+
 typedef unsigned int u32;
 
 extern u32 gUnknown_030036A4;

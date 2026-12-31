@@ -1,22 +1,11 @@
+#include "functions.h"
+#include "globals.h"
+
 extern void sub_08000F24(void *);
 extern void sub_080020FC(void *, int);
-extern void sub_08002138(void *, unsigned int);
-extern void sub_08004458(unsigned char, unsigned char);
-extern void sub_080047B4(void);
-extern int sub_08004B18(int);
-extern int sub_08017400(int, int);
-extern void sub_0802AB84(void *);
-extern void sub_08031434(void *, int);
 extern void sub_08036AF0(void *, unsigned int);
 extern void sub_08037548(void *, int, unsigned int, int);
-extern void sub_0803ABE0(void *);
-extern void sub_0803AF10(void *);
-extern int sub_0803AFA4(void *);
-extern void sub_0803B02C(void *, int, int);
 extern void sub_0803B074(void *, int, int);
-extern void sub_0803B0D4(void *);
-extern void sub_0803B148(void *, int, int);
-extern unsigned char gUnknown_03002BEC;
 
 struct RowA {
     unsigned char pad[0x26];
@@ -37,7 +26,7 @@ void sub_0803B524(void *arg)
     unsigned int state;
     if (obj[0xE2] == 0) {
         sub_0803AF10(obj);
-        *(unsigned short *)(obj + 0xdc) = sub_08017400(20, 100);
+        *(unsigned short *)(obj + 0xdc) = RandomRange(20, 100);
         if (obj[0x5c] == 0xc && obj[0xe0] == 0x5c)
             *(unsigned short *)(obj + 0xf2) |= 0x40;
     }
@@ -77,7 +66,7 @@ void sub_0803B524(void *arg)
                 *(unsigned int *)(obj + 0x58) &= 0xFFFF7FFF;
             }
             if (*(unsigned int *)(obj + 0x58) & 0x40000) {
-                *timer = sub_08017400(20, 100);
+                *timer = RandomRange(20, 100);
                 obj[0xe3] |= 4;
                 sub_08037548(obj, 0, ((obj[0x5f] + 0x10) & 0xff) >> 5, 0);
             }

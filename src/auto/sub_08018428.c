@@ -1,4 +1,4 @@
-extern void sub_0800DFFC(void *, void *);
+#include "functions.h"
 
 void sub_08018428(void *src, void *unk)
 {

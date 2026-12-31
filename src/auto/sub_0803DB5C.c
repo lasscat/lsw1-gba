@@ -1,6 +1,7 @@
-extern void *sub_08004A14(unsigned char arg0, unsigned char arg1);
-extern void *sub_0803DA74(unsigned int arg0, unsigned int arg1);
+#include "functions.h"
+
 extern void sub_08000BF4(void *arg0, unsigned int arg1);
+extern unsigned char gUnknown_03000138[];
 
 /* Placeholder names: the struct and the meaning of the flag bits are not known yet. */
 
@@ -30,8 +31,7 @@ void *sub_0803DB5C(unsigned int arg0, unsigned int arg1)
     object->unk106 = entry->unk0e;
     object->unk107 = 1;
     if (entry->unk0f != 0) {
-        /* the object gets the address of the IWRAM block at 0x03000138 */
-        sub_08000BF4(object, 0x03000138);
+        sub_08000BF4(object, (unsigned int)gUnknown_03000138);
         object->unk58 |= 0x01000001;
         object->unkB5 = (object->unkB5 & 0x0f) | 0x30;
     }

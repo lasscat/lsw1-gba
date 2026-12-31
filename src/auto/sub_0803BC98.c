@@ -1,5 +1,6 @@
+#include "functions.h"
+
 extern void sub_080020FC(void *obj, int val);
-extern void sub_0803ABE0(void *obj);
 extern void sub_08036AF0(unsigned int obj, unsigned int val);
 
 struct Obj3BC98 {

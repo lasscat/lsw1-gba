@@ -1,3 +1,5 @@
+#include "functions.h"
+
 typedef struct Obj {
     unsigned char pad00[8];
     int unk08;
@@ -25,10 +27,8 @@ typedef struct Obj {
 
 void sub_080020FC(struct Obj *obj, int val);
 void sub_08000F24(struct Obj *p);
-int sub_080015E0(unsigned int a, unsigned int b, unsigned int c, unsigned int d, int e);
 extern void *sub_08033374(int a, int b);
 void sub_08036AF0(unsigned int obj, unsigned int val);
-void sub_0803ABE0(struct Obj *obj);
 
 void sub_08031978(struct Obj *p)
 {

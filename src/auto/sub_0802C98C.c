@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct SaveFlags
 {
     unsigned char pad[0x446];

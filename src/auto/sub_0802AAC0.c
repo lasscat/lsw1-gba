@@ -1,3 +1,5 @@
+#include "functions.h"
+
 typedef struct Sub2AAC0Node {
     struct Sub2AAC0Node *next;
     unsigned char fill_04[88];

@@ -1,8 +1,9 @@
+#include "functions.h"
+
 extern unsigned char gUnknown_08056C3C[];
 extern unsigned char gUnknown_0805671C[];
 
 extern int sub_080369BC(unsigned char *p);
-extern void sub_08036A08(void *a, int b);
 
 struct S36D34 {
     unsigned char _00[0x64];

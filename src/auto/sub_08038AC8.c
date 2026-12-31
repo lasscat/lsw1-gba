@@ -1,3 +1,5 @@
+#include "functions.h"
+
 extern void *gUnknown_03007014;
 
 /* Placeholder names */
@@ -12,7 +14,6 @@ struct Unknown
 };
 
 void sub_08037548(void *arg0, int arg1, void *arg2, int arg3);
-void sub_0802A758(void *arg0, int arg1);
 void sub_080013F4(void *arg0, unsigned int arg1, unsigned int arg2, unsigned int arg3);
 
 void sub_08038AC8(struct Unknown *arg)

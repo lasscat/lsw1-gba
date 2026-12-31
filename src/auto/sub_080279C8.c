@@ -1,3 +1,5 @@
+#include "functions.h"
+
 typedef struct Sprite Sprite;
 struct Sprite {
     int unk0[3];

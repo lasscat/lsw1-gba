@@ -1,5 +1,4 @@
-int sub_08005C74(int a, void *b, unsigned short c);
-int sub_08005EA4(int a, int b, unsigned short c, unsigned short d, int e, int f);
+#include "functions.h"
 
 int sub_08005B3C(int a, void *b, unsigned short c, unsigned short d, int e, int f)
 {

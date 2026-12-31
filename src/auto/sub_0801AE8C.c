@@ -1,4 +1,4 @@
-unsigned int sub_0801AEB4(int a, int b, int c);
+#include "functions.h"
 
 unsigned short sub_0801AE8C(int a, int b, int c)
 {

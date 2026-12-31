@@ -1,6 +1,7 @@
+#include "functions.h"
+
 extern int sub_08008948(void *arg0, void *arg1);
-extern void sub_08002138(void *arg0, unsigned int arg1);
-extern unsigned short gUnknown_03003430[];
+extern unsigned short gKeyState[];
 extern unsigned int gUnknown_0300332C[];
 
 typedef struct {
@@ -36,7 +37,7 @@ void sub_0803DCD4(Ent *a0, Ent *a1)
     if (a1->unkE1 != 0x18)
         return;
     if (a0->unkF5 != 0) {
-        if ((gUnknown_03003430[2] & 1) == 0)
+        if ((gKeyState[2] & 1) == 0)
             return;
     }
     if (*(unsigned char *)&a0->unk106 != 0 && sub_08008948(a0, a1) != 0) {

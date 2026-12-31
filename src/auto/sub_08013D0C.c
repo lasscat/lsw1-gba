@@ -1,14 +1,6 @@
+#include "functions.h"
+
 extern unsigned int gUnknown_0300368C;
-void sub_08000350(void);
-void sub_08006EB8(void);
-void sub_08008454(void);
-void sub_0800A074(void);
-void sub_08015564(void);
-void sub_08015DAC(void);
-void sub_0801EBF0(void);
-void sub_08024888(void);
-void sub_08029D70(void);
-void sub_0802D13C(void);
 
 void sub_08013D0C(void)
 {

@@ -1,7 +1,7 @@
-extern unsigned char gUnknown_03002E70;
+#include "functions.h"
+#include "globals.h"
+
 extern void *gUnknown_03002EB4[];
-void sub_080072A4(unsigned char *info, void *src, int size, void *dst);
-int sub_08017484(int x);
 
 typedef struct {
     unsigned char *data;

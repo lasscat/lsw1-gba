@@ -1,7 +1,8 @@
+#include "functions.h"
+
 extern unsigned int gUnknown_0804EC84[];
 
 void sub_08000FF4(void *arg0, unsigned int arg1, unsigned int arg2, unsigned int arg3);
-void sub_080294FC(void *arg0);
 
 typedef struct Obj Obj;
 struct Obj {

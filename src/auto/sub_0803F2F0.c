@@ -1,7 +1,7 @@
-extern void sub_080137A0(void *arg0, int arg1, int arg2);
+#include "functions.h"
+#include "globals.h"
 
 extern void *gUnknown_0300701C;
-extern int gUnknown_030072EC;
 
 void sub_0803F2F0(void)
 {

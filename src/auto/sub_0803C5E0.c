@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct Param_0803C5E0 {
     int unk0;
     short unk4;
@@ -47,15 +49,9 @@ struct Obj_0803C5E0 {
     unsigned int unk114;
 };
 
-extern void *sub_08004A14(unsigned char arg0, unsigned char arg1);
 extern void *sub_08000234(void);
-extern void sub_08002138(void *arg0, unsigned int arg1);
 extern void sub_080020FC(void *arg0, int arg1);
 extern void sub_08000DA4(void *arg0, int arg1, int arg2);
-extern int sub_0801419C(int x, int y);
-extern void sub_080144F4(void *arg0);
-extern unsigned int sub_08004A5C(unsigned char arg0, unsigned char arg1);
-extern void sub_0803C6D4(void);
 
 void *sub_0803C5E0(unsigned char arg0, unsigned char arg1)
 {

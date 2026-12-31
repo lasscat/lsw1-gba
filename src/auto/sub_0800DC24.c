@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct Sub0800DC24Node {
     struct Sub0800DC24Node *next;
     unsigned char unk_04[84];

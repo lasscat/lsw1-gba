@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct Node_0802D368 {
     struct Node_0802D368 *next;
     unsigned char unk4[208];

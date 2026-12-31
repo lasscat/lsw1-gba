@@ -1,3 +1,5 @@
+#include "functions.h"
+
 void sub_0802AB1C(void *a0, unsigned int a1)
 {
     unsigned char *r2 = a0;

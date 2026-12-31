@@ -1,5 +1,5 @@
-extern void sub_0800EABC(int a, int b, int c, int d);
-extern void sub_0800E9B4(unsigned int a);
+#include "functions.h"
+
 extern void *sub_0801D0AC(const char *index);
 extern int sub_0800EDD8(int start_x, int place_x, int line_y, int place_y, unsigned char *text, int mode);
 extern unsigned int gUnknown_0804C91C;

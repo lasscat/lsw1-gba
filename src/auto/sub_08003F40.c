@@ -1,3 +1,5 @@
+#include "functions.h"
+
 extern int gUnknown_0804BA04[];
 
 void sub_08003F40(void *a)

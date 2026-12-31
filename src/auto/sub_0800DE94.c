@@ -1,3 +1,5 @@
+#include "functions.h"
+
 unsigned char sub_0800DE94(unsigned char *data, int len)
 {
     unsigned int crc = 0;

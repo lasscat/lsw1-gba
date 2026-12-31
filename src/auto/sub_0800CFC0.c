@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct S0800CFC0
 {
     struct S0800CFC0 *next;

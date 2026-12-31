@@ -1,5 +1,5 @@
-extern unsigned char gUnknown_03002BC8[];
-int sub_08005B90(int a, void *b, unsigned short c, unsigned short d);
+#include "functions.h"
+#include "globals.h"
 
 typedef struct {
     void **p0;

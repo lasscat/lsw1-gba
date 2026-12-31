@@ -1,4 +1,4 @@
-void sub_0801E6E4(void *a, unsigned short b);
+#include "functions.h"
 
 unsigned short sub_0801E6A0(void *a, unsigned short b, unsigned char c, unsigned short d)
 {

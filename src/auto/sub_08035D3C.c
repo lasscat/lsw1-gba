@@ -1,3 +1,5 @@
+#include "functions.h"
+
 void sub_0801C19C(unsigned int arg);
 
 struct Inner35D3C {

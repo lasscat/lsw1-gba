@@ -1,7 +1,5 @@
-extern unsigned char gUnknown_03002EC4[];
-extern unsigned char gUnknown_03002F3C[];
-extern unsigned int gUnknown_03002F28;
-extern unsigned int gUnknown_03002F38;
+#include "functions.h"
+#include "globals.h"
 
 void *memcpy(void *dst, const void *src, unsigned int n);
 

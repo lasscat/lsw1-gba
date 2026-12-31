@@ -1,7 +1,6 @@
-void sub_08000F50(void *arg);
+#include "functions.h"
+
 void sub_080020FC(void *obj, int val);
-void sub_08002138(void *, unsigned int);
-void sub_080109C4(void *, int);
 
 void sub_0803957C(void *arg)
 {

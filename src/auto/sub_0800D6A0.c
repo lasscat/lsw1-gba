@@ -1,3 +1,5 @@
+#include "functions.h"
+
 typedef struct {
     unsigned char pad_000[0xd0];
     unsigned int field_d0;
@@ -16,7 +18,6 @@ typedef struct {
     unsigned char field_f2;
 } Entity;
 
-extern unsigned int sub_08004A5C(unsigned char, unsigned char);
 extern Entity *sub_08040664(unsigned int, int, int, int);
 
 void sub_0800D6A0(void *arg)

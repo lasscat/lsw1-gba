@@ -1,3 +1,5 @@
+#include "functions.h"
+
 void sub_0802BA5C(void *arg0)
 {
     unsigned int **r3 = (unsigned int **)((char *)arg0 + 0x10C);

@@ -1,3 +1,5 @@
+#include "functions.h"
+
 extern unsigned char gUnknown_0300332C[];
 
 struct Sub11324 {
@@ -9,7 +11,6 @@ struct Sub11324 {
 };
 
 int sub_08033374(int a, int b);
-void sub_080312B0(int a, int b, int c, int d, int e, int f, int g, void *h);
 
 void sub_08011324(struct Sub11324 *p)
 {

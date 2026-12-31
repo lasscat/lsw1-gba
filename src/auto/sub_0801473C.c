@@ -1,6 +1,4 @@
-int sub_080131E4(int a, int b, int c, int d);
-int sub_0801346C(int a, int b);
-int sub_08012FAC(int a, int b, int c);
+#include "functions.h"
 
 int sub_0801473C(int *p)
 {

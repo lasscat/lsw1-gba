@@ -1,4 +1,5 @@
-extern void sub_080188B8(void);
+#include "functions.h"
+
 struct Node {
     struct Node *next;
     unsigned char pad[0xAD];

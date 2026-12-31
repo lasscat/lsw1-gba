@@ -1,5 +1,6 @@
+#include "functions.h"
+
 extern unsigned char gUnknown_03006B1C[];
-extern int sub_0801419C(int x, int y);
 extern void sub_080393C4(void *obj, unsigned char count);
 extern void sub_0802EAC8(void *obj);
 

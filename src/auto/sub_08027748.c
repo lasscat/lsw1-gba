@@ -1,8 +1,6 @@
+#include "functions.h"
+
 extern int gUnknown_0300368C[];
-extern void sub_08005870(int page, int column, int row, int width, int height, int value);
-extern void sub_08006988(int, int, int);
-void sub_0800EABC(int a, int b, int c, int d);
-extern void sub_080277DC(void);
 
 void sub_08027748(void)
 {

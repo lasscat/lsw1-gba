@@ -1,13 +1,11 @@
+#include "functions.h"
+
 typedef unsigned char u8;
 typedef unsigned short u16;
 typedef unsigned int u32;
 
-extern void sub_0802AF4C(void *);
-extern void sub_08037798(void *, int);
 extern void sub_080020FC(void *, int);
-extern void sub_0802A758(void *, int);
 extern void sub_08036AF0(unsigned int, unsigned int);
-extern void sub_0803ABE0(void *);
 extern unsigned int gUnknown_FFFBFFFF;
 
 void sub_08031E24(void *arg0)

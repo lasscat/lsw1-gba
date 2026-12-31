@@ -1,6 +1,4 @@
-extern unsigned int sub_08004A5C(unsigned char, unsigned char);
-extern void sub_0802AC3C(void *, int);
-extern int sub_0801419C(int x, int y);
+#include "functions.h"
 
 typedef struct {
     unsigned char unk00[4];

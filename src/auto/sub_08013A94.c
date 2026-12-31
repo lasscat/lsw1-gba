@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct Ent
 {
     struct Ent *f0;

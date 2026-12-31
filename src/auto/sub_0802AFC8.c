@@ -1,3 +1,5 @@
+#include "functions.h"
+
 void *sub_08000234(void);
 
 extern void *gUnknown_080516F8[];

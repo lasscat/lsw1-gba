@@ -1,3 +1,5 @@
+#include "functions.h"
+
 void sub_0801E224(void)
 {
     *(volatile unsigned short *)0x04000200 = *(volatile unsigned short *)0x04000200 & 0xFFFB;

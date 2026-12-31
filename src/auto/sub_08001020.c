@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct QT { unsigned char a[10]; unsigned char count; unsigned char b; unsigned short t[1]; };
 int sub_08001020(unsigned char *arg0, unsigned int arg1, int *arg2)
 {

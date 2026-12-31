@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct Node
 {
     unsigned char unk00[0x0c];
@@ -14,8 +16,6 @@ struct Node
 };
 
 void sub_08000494(struct Node *node);
-void sub_08000D00(void *arg0, int arg1);
-extern int sub_0801419C(int x, int y);
 
 void sub_08033CD4(struct Node *a)
 {

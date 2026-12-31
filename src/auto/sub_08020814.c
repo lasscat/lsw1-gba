@@ -1,8 +1,9 @@
-extern void sub_08005870(int page, int column, int row, int width, int height, int value);
+#include "functions.h"
+#include "globals.h"
+
 extern void *sub_0801D0AC(const char *index);
 extern int sub_0800EDD8(int start_x, int place_x, int line_y, int place_y, unsigned char *text, int mode);
 extern void sub_0800F454(int value);
-extern int gUnknown_030069C0[];
 
 void sub_08020814(void)
 {

@@ -1,4 +1,5 @@
-extern int sub_08011850(const char *a, const char *b, int c);
+#include "functions.h"
+
 extern char *gUnknown_03006714;
 
 void *sub_0801D0AC(const char *a)

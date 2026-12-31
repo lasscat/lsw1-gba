@@ -1,3 +1,5 @@
+#include "functions.h"
+
 void sub_0801530C(void *p, unsigned int r1)
 {
     unsigned short *sp = (unsigned short *)p;

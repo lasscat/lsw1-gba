@@ -1,3 +1,5 @@
+#include "functions.h"
+
 void sub_08003DA4(void *r0)
 {
     void *r2;

@@ -1,9 +1,7 @@
-extern void *sub_08004A14(unsigned char arg0, unsigned char arg1);
+#include "functions.h"
+
 void *sub_08000234(void);
-void sub_08000D7C(void *arg0, int arg1, int arg2);
-extern int sub_0801419C(int x, int y);
 void sub_0803DCD4(void);
-void sub_0803DBE0(void);
 void sub_0803DDB0(void);
 
 struct Entry {
@@ -11,7 +9,6 @@ struct Entry {
     unsigned short unk04;
     unsigned short unk06;
 };
-
 
 struct Vec {
     int x;

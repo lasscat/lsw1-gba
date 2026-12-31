@@ -1,4 +1,5 @@
-extern unsigned char gUnknown_03006F8C[];
+#include "functions.h"
+#include "globals.h"
 
 void sub_0800DB4C(void)
 {

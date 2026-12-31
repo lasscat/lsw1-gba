@@ -1,3 +1,5 @@
+#include "functions.h"
+
 extern unsigned int gUnknown_030031C4;
 
 void sub_0800BE30(void *arg0)

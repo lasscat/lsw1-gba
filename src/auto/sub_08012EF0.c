@@ -1,4 +1,4 @@
-int sub_08043C3C_from_thumb(int a, int b);
+#include "functions.h"
 
 int sub_08012EF0(int a)
 {

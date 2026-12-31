@@ -1,3 +1,5 @@
+#include "functions.h"
+
 void sub_0800E1C4(unsigned short a)
 {
     a = (unsigned short)((unsigned int)a << 16 >> 16);

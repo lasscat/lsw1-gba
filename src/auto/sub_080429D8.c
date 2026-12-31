@@ -1,10 +1,7 @@
+#include "functions.h"
+
 extern unsigned char gUnknown_0300332C[];
 extern unsigned char gUnknown_03006B1C[];
-
-void sub_08013DB4(unsigned int arg0);
-void sub_08013DEC(unsigned int arg0, unsigned int arg1, unsigned int arg2);
-unsigned int sub_0802CC4C(int arg0);
-extern void sub_08042808(void);
 
 typedef struct {
     unsigned char a[12];

@@ -1,3 +1,5 @@
+#include "functions.h"
+
 typedef struct {
     int mode;
     signed char idx;
@@ -13,23 +15,7 @@ extern int gUnknown_0804CB6C;
 extern int gUnknown_0804CB5C[];
 extern unsigned char gUnknown_0892B01C[];
 
-extern void sub_0801E458(unsigned char a);
-extern void sub_0802534C(void);
-extern void sub_0800554C(unsigned short mode);
-extern void sub_08005648(unsigned short a);
-extern void sub_080053D4(unsigned int a, unsigned int b);
-extern void sub_08005674(int arg0);
 extern void sub_08009F98(int a, int b, int c);
-extern void sub_08006988(int index, int x, int y);
-extern void sub_080054F4(unsigned char);
-extern void sub_0801C210(int a);
-extern void sub_08046784(unsigned int a, unsigned int b);
-extern int sub_08005AE8(int a, void *b, unsigned short c, unsigned short d, int e, int f);
-extern void sub_08005470(int a, int b);
-extern void sub_080054C4(unsigned char);
-extern void sub_0802216C(void);
-extern void sub_08021FEC(int a);
-extern void sub_080187F8(unsigned short a, int b);
 
 void sub_08021B8C(void)
 {

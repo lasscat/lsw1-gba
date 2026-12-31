@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct U080179C0 { int a; int b; };
 struct S080179C0
 {
@@ -14,8 +16,6 @@ struct S080179C0
     int unk_48;
 };
 extern struct S080179C0 gUnknown_03004980;
-extern void sub_080137A0(void *arg0, int arg1, int arg2);
-void sub_0802C164(void *arg0);
 
 void sub_080179C0(int arg0)
 {

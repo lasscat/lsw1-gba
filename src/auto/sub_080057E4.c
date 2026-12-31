@@ -1,5 +1,7 @@
+#include "functions.h"
+#include "globals.h"
+
 void CpuSet(const void *src, void *dest, unsigned int count);
-extern unsigned char gUnknown_03002C54[];
 
 void sub_080057E4(int a, unsigned short b, unsigned short c, void *src)
 {

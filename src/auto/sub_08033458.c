@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct Entry {
     void (*fn0)(void *);
     unsigned char pad4[4];
@@ -23,7 +25,6 @@ struct Flags {
 
 extern struct Entry gUnknown_08054F3C[];
 
-int sub_08017400(int a, int b);
 void sub_08033618(void *obj, void *s, unsigned int x, unsigned int y, unsigned int z);
 void sub_08000C7C(void *arg0, void *arg1, void *arg2, int arg3);
 void sub_0800074C(void *arg0, void *arg1);
@@ -41,7 +42,7 @@ void sub_08033458(unsigned char *obj, unsigned int idx, int c, int d)
     }
     obj[0x10F] = idx;
     {
-        int r = sub_08017400(gUnknown_08054F3C[idx].b0c, gUnknown_08054F3C[idx].b0d);
+        int r = RandomRange(gUnknown_08054F3C[idx].b0c, gUnknown_08054F3C[idx].b0d);
         e = &gUnknown_08054F3C[idx];
         obj[0x10E] = r;
     }

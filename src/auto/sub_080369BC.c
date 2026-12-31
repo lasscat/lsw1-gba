@@ -1,8 +1,8 @@
-extern int sub_08017400(int a, int b);
+#include "functions.h"
 
 unsigned char sub_080369BC(unsigned char *p)
 {
-    unsigned int r = sub_08017400(0, 99);
+    unsigned int r = RandomRange(0, 99);
     int i = 0;
     if (r >= p[1]) {
         unsigned char *q = p + 1;

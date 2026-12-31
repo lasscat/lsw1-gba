@@ -1,11 +1,10 @@
+#include "functions.h"
+
 extern unsigned char gUnknown_03006B1C[];
 extern unsigned int gUnknown_03006AF0[];
 extern unsigned int gUnknown_03004980[];
 
-void sub_0802C428(void);
-void sub_0802C910(void);
 void sub_08017BC4(void);
-void sub_0802C960(void);
 
 void sub_080273E0(void)
 {

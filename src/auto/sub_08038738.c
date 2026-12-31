@@ -1,6 +1,6 @@
+#include "functions.h"
+
 // Declarations for unmatched callees
-void sub_08038024(void *arg);
-void sub_0802AB1C(void *arg, unsigned int value);
 
 void sub_08038738(void *arg)
 {

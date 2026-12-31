@@ -1,3 +1,5 @@
+#include "functions.h"
+
 /* Sets bit "bit" of the byte at gUnknown_03006B1C[0x3CE + index] to "value".
    The compiler emits the clear-then-add sequence of the original code. */
 

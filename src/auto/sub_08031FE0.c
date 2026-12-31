@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct Sub {
     unsigned char pad0[0xC];
     unsigned int unk0C;
@@ -20,10 +22,8 @@ struct unk {
 };
 
 extern unsigned int gUnknown_0300340C;
-int sub_080015E0(unsigned int a, unsigned int b, unsigned int c, unsigned int d, int e);
 void sub_080020FC(struct unk *obj, int val);
 void sub_08036AF0(unsigned int obj, unsigned int val);
-void sub_0803ABE0(struct unk *obj);
 
 void sub_08031FE0(struct unk *p)
 {

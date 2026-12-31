@@ -1,7 +1,6 @@
-extern void *sub_08004A14(unsigned char arg0, unsigned char arg1);
+#include "functions.h"
+
 extern void *sub_08033374(int a, int b);
-extern void sub_080144F4(void *p);
-extern int sub_0801419C(int x, int y);
 
 struct Entry {
     int unk00;

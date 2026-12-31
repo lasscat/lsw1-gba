@@ -1,10 +1,8 @@
+#include "functions.h"
+
 extern int gUnknown_03006AFC[];
 extern unsigned char gUnknown_030024EC[];
-extern void sub_08005870(int page, int column, int row, int width, int height, int value);
-extern void sub_08018840(unsigned short, unsigned int);
-extern void sub_0801DF88(void);
 extern void sub_080004C0(void *);
-extern void sub_0800A040(void);
 void sub_0803FED8(void)
 {
     if (gUnknown_03006AFC[1] == 0)

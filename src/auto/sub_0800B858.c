@@ -1,6 +1,4 @@
-
-extern int sub_08004A5C(unsigned char a, unsigned char b);
-extern int sub_08002138(void *obj, unsigned int arg);
+#include "functions.h"
 
 void sub_0800B858(void *arg)
 {

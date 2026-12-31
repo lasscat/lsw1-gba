@@ -1,6 +1,6 @@
+#include "functions.h"
 
 extern int sub_08008948(void *arg);
-extern int sub_0802EC50(void *arg0, void *arg1);
 
 void sub_0802F1C4(void *a, void *b)
 {

@@ -1,3 +1,5 @@
+#include "functions.h"
+
 /* Placeholder names: the struct and the meaning of the fields are not known yet. */
 
 struct Node
@@ -21,7 +23,6 @@ struct Node
 extern struct Node *gUnknown_030024EC;
 
 void sub_08033374(int a, int b);
-void sub_080312B0(int a, int b, int c, int d, int e, int f, int g, void *h);
 
 void sub_08042D80(void)
 {

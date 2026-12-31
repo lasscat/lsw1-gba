@@ -1,3 +1,5 @@
+#include "functions.h"
+
 void sub_0802FAD0(void *arg0)
 {
     unsigned char *p = (unsigned char *)arg0;

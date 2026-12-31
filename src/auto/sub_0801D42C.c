@@ -1,5 +1,6 @@
+#include "functions.h"
+
 extern void *gUnknown_03006718[];
-extern void *sub_0801D35C(void *r0);
 
 int sub_0801D42C(unsigned char **arg0, int arg1)
 {

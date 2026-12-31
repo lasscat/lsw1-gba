@@ -1,13 +1,10 @@
+#include "functions.h"
+#include "globals.h"
+
 extern void sub_08000F24(void *p);
 extern void sub_08000FA4(void *arg0, int arg1, int arg2, int arg3);
 extern void sub_080020FC(void *obj, int val);
-extern void sub_08002138(void *, unsigned int);
-extern void sub_08004458(unsigned char a, unsigned char b);
-extern void sub_080047B4(void);
-extern void sub_0802A758(void *arg0, int arg1);
-extern void sub_0802AB84(void *arg0);
 extern void sub_08036AF0(unsigned int obj, unsigned int val);
-extern void sub_0803ABE0(void *obj);
 
 struct Entry3B9BC {
     int unk0;
@@ -16,7 +13,6 @@ struct Entry3B9BC {
 };
 
 extern struct Entry3B9BC gUnknown_0804FB00[];
-extern unsigned char gUnknown_03002BEC;
 
 struct Obj3B9BC {
     int unk0;

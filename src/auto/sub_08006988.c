@@ -1,3 +1,5 @@
+#include "functions.h"
+
 typedef struct {
     char pad1[24];
     int field18;

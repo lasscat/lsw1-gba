@@ -1,6 +1,7 @@
+#include "functions.h"
+
 int sub_0800EB7C(unsigned char *p);
 int sub_0800EBF0(unsigned char *p);
-int sub_0800EF98(int a0, int a1, int a2, unsigned char *a3);
 
 int sub_0800EF10(int a0, int a1, int a2, unsigned char *a3, int flags)
 {

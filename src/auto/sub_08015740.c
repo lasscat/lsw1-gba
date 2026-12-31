@@ -1,3 +1,5 @@
+#include "functions.h"
+
 typedef unsigned char u8;
 
 struct Entry {
@@ -8,7 +10,6 @@ struct Entry {
 
 extern unsigned int sub_0801597C(void *arg);
 extern unsigned int sub_080159C8(void *arg);
-extern void sub_080158B4(unsigned int index, void *arg0, void *arg1);
 extern struct Entry gUnknown_030048A0[];
 
 unsigned int sub_08015740(void *arg0, void *arg1)

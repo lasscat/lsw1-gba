@@ -1,4 +1,4 @@
-extern void sub_0801D66C(void *r0, void *r1);
+#include "functions.h"
 
 void sub_0801D47C(void *r0, void *r1)
 {

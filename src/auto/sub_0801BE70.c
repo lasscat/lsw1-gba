@@ -1,4 +1,4 @@
-extern void sub_080468EC(int, int);
+#include "functions.h"
 
 void sub_0801BE70(int arg0, int arg1)
 {

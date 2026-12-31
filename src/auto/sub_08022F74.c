@@ -1,8 +1,7 @@
-extern void sub_08018840(unsigned short, unsigned int);
+#include "functions.h"
+
 extern void sub_080004C0(void *);
 extern unsigned char gUnknown_030024EC[];
-void sub_08005674(int arg0);
-void sub_080054F4(unsigned char arg0);
 
 void sub_08022F74(void)
 {

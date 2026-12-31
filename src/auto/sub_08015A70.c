@@ -1,3 +1,5 @@
+#include "functions.h"
+
 void sub_08015A70(void *arg0, unsigned int arg1, unsigned int arg2)
 {
     unsigned short *r0;

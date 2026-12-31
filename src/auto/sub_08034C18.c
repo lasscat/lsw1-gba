@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct Node
 {
     unsigned char unk00[0x0C];
@@ -20,8 +22,6 @@ struct Pos
 };
 
 extern unsigned int gUnknown_0300340C;
-int sub_08001080(struct Node *obj, int flag, struct Pos *out);
-extern void sub_08002138(void *, unsigned int);
 
 void sub_08034C18(struct Node *node)
 {

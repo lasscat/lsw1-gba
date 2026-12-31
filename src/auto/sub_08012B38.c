@@ -1,5 +1,4 @@
-void sub_08012AB4(void);
-void sub_08012ADC(void);
+#include "functions.h"
 
 void sub_08012B38(void)
 {

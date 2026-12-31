@@ -1,4 +1,5 @@
-extern void CpuFastSet(void *src, void *dst, unsigned int mode);
+#include "functions.h"
+
 extern void LZ77UnCompVram(const void *src, void *dst);
 extern void RLUnCompVram(const void *src, void *dst);
 extern void sub_03000330_veneer(const void *src, void *dst, int unk);

@@ -1,4 +1,4 @@
-extern int gUnknown_03002F34;
+#include "globals.h"
 
 struct S08009F98 {
     short a;

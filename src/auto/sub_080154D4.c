@@ -1,3 +1,5 @@
+#include "functions.h"
+
 typedef struct Entry {
     unsigned char f0;
     unsigned char f1;

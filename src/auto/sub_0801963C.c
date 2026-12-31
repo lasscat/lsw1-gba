@@ -1,4 +1,4 @@
-void sub_080125F8(void);
+#include "functions.h"
 
 void sub_0801963C(unsigned short r0)
 {

@@ -1,5 +1,4 @@
-void sub_080021E8(void *arg0);
-void sub_080023D8(void *arg0);
+#include "functions.h"
 
 void sub_08000C34(void *arg0, unsigned int arg1, unsigned int arg2)
 {

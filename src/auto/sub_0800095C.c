@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct DataElem095C {
     unsigned int val;
     unsigned char filler[8];

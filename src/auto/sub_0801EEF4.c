@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct Sub0801EEF4Entry {
     unsigned char unk0;
     unsigned char unk1;
@@ -45,23 +47,7 @@ extern unsigned char gUnknown_03006B1C[];
 extern struct Sub0801EEF4B gUnknown_0300332C;
 extern int gUnknown_0300368C[];
 
-extern void sub_0801E458(unsigned char a);
-extern void sub_0801E224(void);
-extern void sub_0802534C(void);
-extern void sub_0800554C(unsigned short mode);
-extern void sub_08005648(unsigned short a);
-extern void sub_080053D4(unsigned int a, unsigned int b);
-extern void sub_08006988(int index, int x, int y);
-extern void sub_08005870(int, int, int, int, int, int);
-extern void sub_080054F4(unsigned char);
-extern void sub_08005470(int, int);
-extern int sub_08005DCC(unsigned char *a, int b, int c);
-extern void sub_0800E9B4(unsigned int a);
-extern void sub_0801F5F8(void);
-extern void sub_0801F4FC(void);
 extern void sub_08009F98(unsigned char *a, int b, int c);
-extern void sub_08029D14(void);
-extern void sub_080187F8(unsigned short a, int b);
 
 void sub_0801EEF4(void)
 {

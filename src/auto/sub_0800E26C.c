@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct S0800E26C {
     char f0[14];
     short f14;
@@ -9,7 +11,6 @@ struct S0800E26C {
 
 extern int sub_080016D0(int a, int b, void **buf, int max);
 extern void sub_0800E58C(int a, int b);
-extern void sub_0800E640(void);
 
 void sub_0800E26C(void)
 {

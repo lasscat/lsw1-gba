@@ -1,3 +1,5 @@
+#include "functions.h"
+
 void CpuSet(const void *src, void *dest, unsigned int count);
 
 void sub_0801845C(void *src, unsigned short *data, unsigned int *unk)

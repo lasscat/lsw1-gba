@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct UnkStruct_0803C3B0 {
     int unk0;
     unsigned short unk4;
@@ -7,9 +9,6 @@ struct UnkStruct_0803C3B0 {
     unsigned char unkA;
     unsigned char unkB;
 };
-
-extern void *sub_08004A14(unsigned char arg0, unsigned char arg1);
-extern void *sub_0803C3B0(struct UnkStruct_0803C3B0 *ptr);
 
 void *sub_0803C380(unsigned char arg0, unsigned char arg1)
 {

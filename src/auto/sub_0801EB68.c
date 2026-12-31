@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct Sub0801EB68Inner {
     int unk0;
     int unk4;

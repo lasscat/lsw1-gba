@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct S27B1C {
     unsigned char pad[0x6C];
     unsigned short f6C;
@@ -25,22 +27,6 @@ extern unsigned int gUnknown_0804EBEC;
 extern unsigned char gUnknown_08E28FB0[];
 extern unsigned char gUnknown_08E2E1D4[];
 extern unsigned char gUnknown_0892B018[];
-
-void sub_0801E458(unsigned char a);
-void sub_0802534C(void);
-int sub_0802CB20(int arg0);
-void sub_08029164(void);
-void sub_0800554C(unsigned short mode);
-void sub_08005648(unsigned short a);
-void sub_080053D4(unsigned int a, unsigned int b);
-void sub_0800569C(int a, unsigned short b);
-int sub_08005B3C(int a, void *b, unsigned short c, unsigned short d, int e, int f);
-int sub_08005DCC(unsigned char *a, int b, int c);
-void sub_080289DC(void);
-void sub_08029D14(void);
-void sub_0801C210(int a);
-void sub_080187F8(unsigned short a, int b);
-void sub_08046784(unsigned int a, unsigned int b);
 
 void sub_08027B1C(void)
 {

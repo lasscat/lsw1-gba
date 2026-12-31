@@ -1,3 +1,5 @@
+#include "functions.h"
+
 void sub_08023B64(void *arg0)
 {
     signed int *r2 = (signed int *)arg0;

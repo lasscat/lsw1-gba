@@ -1,3 +1,5 @@
+#include "functions.h"
+
 typedef unsigned char u8;
 typedef unsigned short u16;
 
@@ -45,8 +47,6 @@ extern struct B gUnknown_08056D60[];
 extern struct C gUnknown_08056D30[];
 
 extern unsigned int sub_08013254(unsigned int, unsigned int, unsigned int, unsigned int);
-extern int sub_0801419C(int x, int y);
-extern void sub_08038128(void *a, unsigned int b, int c);
 
 void sub_08038594(struct Obj *a, int idx)
 {

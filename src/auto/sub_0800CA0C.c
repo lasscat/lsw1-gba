@@ -1,6 +1,4 @@
-extern unsigned int sub_08004A5C(unsigned char, unsigned char);
-extern void sub_0800037C(unsigned int);
-extern void sub_0800455C(unsigned char, unsigned char);
+#include "functions.h"
 
 struct Obj_0800CA0C
 {

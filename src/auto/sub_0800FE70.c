@@ -1,4 +1,5 @@
-extern unsigned char gUnknown_030033EC[];
+#include "functions.h"
+#include "globals.h"
 
 unsigned int sub_0800FE70(void)
 {

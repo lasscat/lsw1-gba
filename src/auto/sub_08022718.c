@@ -1,3 +1,5 @@
+#include "functions.h"
+
 typedef struct {
     int unk0[3];
     int x;

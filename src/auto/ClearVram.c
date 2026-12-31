@@ -1,3 +1,5 @@
+#include "functions.h"
+
 typedef struct
 {
     unsigned int sad;
@@ -5,7 +7,7 @@ typedef struct
     unsigned int cnt;
 } Dma3Regs;
 
-void sub_08017220(void)
+void ClearVram(void)
 {
     unsigned short v;
     unsigned short *src = &v;

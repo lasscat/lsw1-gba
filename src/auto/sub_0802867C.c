@@ -1,3 +1,5 @@
+#include "functions.h"
+
 typedef struct { int tag; int x; int y; int pad[3]; } Ent;
 typedef struct { unsigned char pad[0x96]; unsigned char w; } Obj;
 typedef struct { int pad[5]; int s; } St;
@@ -5,8 +7,6 @@ extern St gUnknown_0300368C;
 extern Obj **gUnknown_03006AF4;
 extern Ent gUnknown_0804EC84[];
 void sub_08000F78(int *arg0, int arg1, int arg2, int arg3);
-void sub_08028448(int);
-void sub_08028238(int);
 
 void sub_0802867C(void)
 {

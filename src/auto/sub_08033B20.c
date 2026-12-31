@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct Obj {
     unsigned char unk00[0x0c];
     unsigned int unk0c;

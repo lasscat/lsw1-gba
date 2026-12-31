@@ -1,3 +1,5 @@
+#include "functions.h"
+
 void sub_080353BC(void *arg)
 {
     unsigned int *a = arg;

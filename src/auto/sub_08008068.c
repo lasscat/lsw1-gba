@@ -1,3 +1,5 @@
+#include "functions.h"
+
 extern char gUnknown_03002E14[];
 
 int sub_08008068(int a)

@@ -1,3 +1,5 @@
+#include "functions.h"
+
 extern struct {
     unsigned char unk0;
     unsigned char unk1;

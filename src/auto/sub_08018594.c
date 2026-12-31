@@ -1,3 +1,5 @@
+#include "functions.h"
+
 void sub_08018594(unsigned short *arg0, unsigned int arg1)
 {
     unsigned int r3 = (arg1 << 0x1e) >> 0x1e;

@@ -1,5 +1,4 @@
-extern void sub_080137A0(void *arg0, int arg1, int arg2);
-extern void sub_08012C90(void *arg0, void *arg1);
+#include "functions.h"
 
 void *sub_08012B88(void *arg0, unsigned int arg1, int arg2)
 {

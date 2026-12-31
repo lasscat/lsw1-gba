@@ -1,4 +1,4 @@
-extern unsigned int sub_08004A5C(unsigned char, unsigned char);
+#include "functions.h"
 
 typedef struct {
     unsigned char unk_00[88];

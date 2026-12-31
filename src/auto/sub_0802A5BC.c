@@ -1,3 +1,5 @@
+#include "functions.h"
+
 void sub_0802A5BC(unsigned char *p, unsigned char a, unsigned char b, int c)
 {
     p[0] = a;

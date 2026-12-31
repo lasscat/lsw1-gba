@@ -1,6 +1,6 @@
-void sub_0801C404(int);
+#include "functions.h"
+#include "globals.h"
 
-extern unsigned char gUnknown_03002BDC;
 extern unsigned int gUnknown_03006B14;
 
 void sub_0800B14C(void *p)

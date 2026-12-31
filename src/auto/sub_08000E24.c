@@ -1,3 +1,5 @@
+#include "functions.h"
+
 void sub_08000E24(void *a, int b)
 {
     void *p = a;

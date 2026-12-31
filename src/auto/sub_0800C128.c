@@ -1,4 +1,4 @@
-void sub_080054F4(unsigned char);
+#include "functions.h"
 
 void sub_0800C128(void *arg)
 {

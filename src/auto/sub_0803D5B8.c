@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct unk {
     unsigned char pad00[0xE8];
     void *slots[4];
@@ -15,7 +17,6 @@ struct unk2 {
     unsigned short unkF2;
 };
 
-unsigned int sub_0803D744(struct unk *obj);
 void *sub_0803D654(unsigned short id, struct unk *obj);
 
 int sub_0803D5B8(struct unk *obj)

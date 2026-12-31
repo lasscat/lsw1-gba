@@ -1,5 +1,4 @@
-void sub_0800AB9C(void);
-void sub_0800AD30(void);
+#include "functions.h"
 
 void sub_0800A074(void)
 {

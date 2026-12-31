@@ -1,3 +1,5 @@
+#include "functions.h"
+
 void sub_080055E4(unsigned short arg0)
 {
     unsigned short r0 = arg0 << 16 >> 16;

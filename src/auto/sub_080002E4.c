@@ -1,5 +1,6 @@
+#include "functions.h"
+
 void *sub_08000234(void);
-void sub_08000D7C(void *arg0, int arg1, int arg2);
 void sub_080156D8(void *arg0, void *arg1);
 
 void *sub_080002E4(int arg0, int arg1, int arg2, void *arg3)

@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct unk
 {
     unsigned char unk00[0x0C];
@@ -10,8 +12,6 @@ struct unk
     unsigned char unk6C[0x70];
     unsigned short unkDC;
 };
-
-extern void sub_08002138(void *, unsigned int);
 
 void sub_080359DC(struct unk *this)
 {

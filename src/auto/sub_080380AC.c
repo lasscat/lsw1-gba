@@ -1,3 +1,5 @@
+#include "functions.h"
+
 void sub_080380AC(unsigned char *a)
 {
     unsigned char v = a[0xE1];

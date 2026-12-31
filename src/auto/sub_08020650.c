@@ -1,17 +1,12 @@
+#include "functions.h"
+#include "globals.h"
+
 extern int gUnknown_0300368C[];
 extern int gUnknown_030069C4[];
-extern int gUnknown_030069C0[];
-extern unsigned short gUnknown_03003430[];
-extern int sub_08011F80(int *, unsigned int, unsigned int, unsigned int, int);
+extern unsigned short gKeyState[];
 extern int sub_08012008(int *, unsigned int, unsigned int, unsigned int, int);
 extern void sub_08000FF4(void *, unsigned short, unsigned int, unsigned int);
-extern void sub_08020814(void);
-extern void sub_0801C3BC(void);
-extern void sub_0801C210(int);
-extern void sub_0801C1D8(void);
 extern void sub_0801BEB8(int);
-extern void sub_0801C314(void);
-extern void sub_08013DEC(unsigned int, unsigned int, unsigned int);
 
 void sub_08020650(void)
 {
@@ -51,7 +46,7 @@ void sub_08020650(void)
         }
     }
     {
-        unsigned short *buttons = gUnknown_03003430;
+        unsigned short *buttons = gKeyState;
         if ((buttons[2] & 0x300) != 0) {
             int *base = gUnknown_030069C0;
             if (base[1] == 0) {
@@ -74,7 +69,7 @@ void sub_08020650(void)
             }
         }
     }
-    if (gUnknown_03003430[2] & 1) {
+    if (gKeyState[2] & 1) {
         int *state = gUnknown_030069C0;
         switch (state[1]) {
         case 0:
@@ -92,7 +87,7 @@ void sub_08020650(void)
         default:
             break;
         }
-    } else if (gUnknown_03003430[2] & 2) {
+    } else if (gKeyState[2] & 2) {
         sub_08013DEC(7, 0, gUnknown_0300368C[2]);
     }
 }

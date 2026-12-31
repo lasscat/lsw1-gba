@@ -1,3 +1,5 @@
+#include "functions.h"
+
 extern unsigned int gUnknown_03006B1C;
 
 void sub_0802CB60(int a, int b)

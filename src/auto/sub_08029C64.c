@@ -1,4 +1,4 @@
-extern unsigned int sub_0800EB2C(void);
+#include "functions.h"
 
 struct SubEntry {
     unsigned char unk00[16];

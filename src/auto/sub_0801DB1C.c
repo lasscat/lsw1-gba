@@ -1,6 +1,6 @@
+#include "functions.h"
+
 int sub_0800EB7C(unsigned char *p);
-void *sub_080135D0(int arg0);
-unsigned int strlen(const char *s);
 
 void sub_0801DB1C(unsigned char *s, void *arg)
 {

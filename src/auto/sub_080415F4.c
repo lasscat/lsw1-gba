@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct S415F4 {
     unsigned char f0;
     unsigned char f1;

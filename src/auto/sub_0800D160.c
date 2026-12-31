@@ -1,9 +1,8 @@
+#include "functions.h"
+
 extern unsigned char *gUnknown_0300340C;
 extern unsigned int gUnknown_0300332C[];
 extern unsigned char gUnknown_03006B1C[];
-
-extern unsigned char sub_08042934(unsigned char arg);
-extern void sub_08042808(void);
 
 struct Unk {
     unsigned char pad0[0x8c];

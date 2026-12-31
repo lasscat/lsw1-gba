@@ -1,7 +1,6 @@
-extern void sub_08018840(int, int);
+#include "functions.h"
+
 extern void sub_080004C0(void *);
-extern void sub_0801C1D8(void);
-extern void sub_0801C3BC(void);
 extern void gUnknown_030024EC;
 
 void sub_08021944(void)

@@ -1,3 +1,5 @@
+#include "functions.h"
+
 struct S
 {
     unsigned char unk00[0x68];

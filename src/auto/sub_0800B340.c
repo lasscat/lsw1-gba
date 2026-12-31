@@ -1,4 +1,4 @@
-void sub_0801BDCC(unsigned char);
+#include "functions.h"
 
 void sub_0800B340(void *p)
 {

@@ -1,7 +1,4 @@
-extern void sub_08018220(void);
-extern unsigned short sub_080475B4(unsigned short arg0, void *arg1);
-extern unsigned short sub_08047728(unsigned short arg0, void *arg1);
-extern void sub_0801826C(void);
+#include "functions.h"
 
 int sub_08018198(int index, int count, void *ptr)
 {

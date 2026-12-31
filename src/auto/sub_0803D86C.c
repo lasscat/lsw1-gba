@@ -1,16 +1,14 @@
+#include "functions.h"
+
 extern void sub_080020FC(void *, int);
-extern void sub_08004458(unsigned char, unsigned char);
 extern int sub_0801BEB8(int);
 extern void sub_0802B450(void *);
-extern void sub_0802B7C8(void);
 extern int sub_0802B814(void *);
-extern void sub_0802B88C(void *);
 extern void sub_0802B99C(void *);
-extern void sub_0802BA5C(void *);
 extern void sub_080393C4(void *, int);
 struct Global { unsigned char pad[0xa8]; int sound; };
 extern struct Global gUnknown_0300332C;
-extern unsigned short gUnknown_03003430;
+extern unsigned short gKeyState;
 
 struct Node {
     unsigned char pad00[0x58];
@@ -54,7 +52,7 @@ void sub_0803D86C(struct Node *node)
                 if (node->unk108 != 0)
                     sub_080393C4(node, node->unk108);
                 sub_080020FC(node, 0x49);
-            } else if (!(gUnknown_03003430 & 0x200) && !(node->unkD4 & 8)) {
+            } else if (!(gKeyState & 0x200) && !(node->unkD4 & 8)) {
                 sub_080020FC(node, 0);
                 sub_0802B7C8();
             } else {

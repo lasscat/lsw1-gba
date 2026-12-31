@@ -1,6 +1,7 @@
-extern unsigned char gUnknown_03002EC4[];
+#include "functions.h"
+#include "globals.h"
+
 extern unsigned short gUnknown_03002FA0[];
-void sub_0800AC6C(void *);
 void sub_0800AF10(void *);
 void sub_0800AAD4(void)
 {

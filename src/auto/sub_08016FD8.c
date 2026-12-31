@@ -1,3 +1,5 @@
+#include "functions.h"
+
 typedef unsigned char u8;
 typedef unsigned short u16;
 typedef signed char s8;
@@ -34,7 +36,6 @@ extern int gUnknown_030049F0[];
 extern unsigned char gUnknown_0300477C[];
 extern unsigned char gUnknown_0804BEB8[];
 extern unsigned char gUnknown_0804BEC8[];
-void sub_08001CC8(int, int, int, int *);
 int sub_080151E8(unsigned char, void *);
 
 int sub_08016FD8(Ent *e)

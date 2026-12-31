@@ -1,4 +1,4 @@
-extern int sub_08002550(void *);
+#include "functions.h"
 
 extern unsigned int gUnknown_030024EC;
 

@@ -1,5 +1,5 @@
-void sub_08000D7C(void *arg0, int arg1, int arg2);
-extern int gUnknown_0804CB7C[];
+#include "functions.h"
+#include "globals.h"
 
 struct Obj {
     int unk_00;

@@ -1,3 +1,5 @@
+#include "functions.h"
+
 void sub_08042BE8(void *r0)
 {
     void *r2 = r0;

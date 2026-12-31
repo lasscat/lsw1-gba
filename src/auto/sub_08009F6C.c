@@ -1,5 +1,5 @@
-extern int gUnknown_03003198;
-void sub_0800A584(int a, int b, int c, int *d);
+#include "functions.h"
+#include "globals.h"
 
 void sub_08009F6C(int a, int b, int c)
 {

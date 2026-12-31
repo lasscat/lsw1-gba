@@ -1,7 +1,9 @@
-extern int *gUnknown_030034A4;
-extern unsigned int gUnknown_0300366C;
+#include "functions.h"
 
-void sub_08012960(void)
+extern int *gUnknown_030034A4;
+extern unsigned int gIntrFlags;
+
+void VCountIntr(void)
 {
     void (*f)(void) = (void (*)(void))gUnknown_030034A4[2];
 
@@ -9,5 +11,5 @@ void sub_08012960(void)
         f();
     gUnknown_030034A4[10]++;
     *(volatile unsigned short *)0x04000202 = 4;
-    gUnknown_0300366C |= 4;
+    gIntrFlags |= 4;
 }

@@ -1,3 +1,5 @@
+#include "functions.h"
+
 void sub_08012ADC(void)
 {
     volatile unsigned short *r = (volatile unsigned short *)0x04000000;

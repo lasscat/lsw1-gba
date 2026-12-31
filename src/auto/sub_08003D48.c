@@ -1,6 +1,6 @@
+#include "functions.h"
+
 int sub_080152E4(const void *arg0);
-void sub_0801530C(void *p, unsigned int r1);
-void sub_0801539C(int arg0);
 
 typedef struct {
     unsigned char unk0[0xB0];
